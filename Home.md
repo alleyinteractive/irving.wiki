@@ -1,1 +1,1 @@
-Welcome to the irving wiki!
+Irving is a ReactJS based, isomorphically rendered, headless CMS frontend application.
