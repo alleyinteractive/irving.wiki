@@ -1,4 +1,4 @@
-WP-Irving is the companion [WordPress plugin](https://github.com/alleyinteractive/wp-irving/) to Core Irving that makes extending and using WordPress as an Irving CMS easy.
+[WP-Irving is the companion WordPress plugin](https://github.com/alleyinteractive/wp-irving/) to Core Irving that makes extending and using WordPress as an Irving CMS easy.
 
 # API
 When enabled, WP-Irving creates new endpoints at example.com/wp-json/irving/v1
