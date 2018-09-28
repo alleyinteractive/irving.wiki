@@ -6,5 +6,3 @@ Table of Contents
 3. [Core Irving](Core-Irving)
 4. [WP-Irving](About-WP-Irving)
 5. [Components](Components)
-    1. [Image](Image-Component)
-    2. [Raw HTML](Raw-HTML)
