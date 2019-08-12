@@ -1,1 +1,0 @@
-One approach to building out the API for Irving is to use templates. A template is a single class that represents a route. These can closely mimic the default WP routing system for ease.
