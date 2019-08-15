@@ -26,6 +26,10 @@ By using a robust API with a simple routing strategy, Irving allows quick and ea
 
 # Setting up your first component
 # Endpoint Overview
+# Lifecycle
+When a user hits an endpoint in Irving, the application fires a request to the CMS' API. The response is parsed by Irving and displayed to the user as rendered React components.
+
+
 # Component API
 When a user hits an endpoint in Irving, the application fires a request to the CMS' API. The response is parsed by Irving and displayed to the user as rendered React components.
 
