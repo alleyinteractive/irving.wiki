@@ -3,6 +3,17 @@ Irving is a ReactJS based, isomorphically rendered, headless CMS frontend applic
 # How does it work?
 Irving is a number of concepts, packages, and libraries that work together to create a powerful ecosystem of development tools.
 
+### Irving Core
+Irving core is an isomorphic node application, ready to act as your site's frontend.
+* Server side rendering
+* Error handling
+* Support for the Irving component API
+
+### Irving NPM
+#### Components Library
+### WP Irving
+### WP Components
+
 This repo is a Node application with express.
 * Server Side Rendering
 
