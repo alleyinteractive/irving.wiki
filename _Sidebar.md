@@ -15,7 +15,7 @@ Table of Contents
 	1. [Auth](authentication)
 	1. [Caching](caching)
 	1. [Internationalization](internationalization)
-	1. [Proxying](proxying)
+	1. [Proxying](Proxying-Requests)
 	1. [React Libraries](react-libraries)
 	1. [SEO](seo)
 	1. [Integrating JS libraries](3rd-party-integrations)
