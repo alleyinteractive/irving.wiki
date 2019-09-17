@@ -2,6 +2,7 @@ Table of Contents
 =================
 
 1. [What is Irving?](what-is-irving)
+1. [Why Irving?](why-use-irving)
 1. Getting Started
 	1. [Creating a Project](creating-a-project)
 	1. [Irving Request Lifecycle](irving-lifecycle)
