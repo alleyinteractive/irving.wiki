@@ -22,7 +22,7 @@ Table of Contents
 	1. [SEO](Search-Engine-Optimization-Considerations)
 	1. [Server/Express](Irving's-Server)
 	1. [Server Side/Isomorphic Rendering](Isomorphic-Rendering)
-	1. [Styling](stylling)
+	1. [Styling Components](Styling-Components)
 1. [Irving Libraries](core-libraries)
 	1. [Persistent Audio Player](persistent-audio-player)
 1. WordPress
