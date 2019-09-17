@@ -7,8 +7,7 @@ Table of Contents
 	1. [Creating a Project](creating-a-project)
 	1. [Irving Request Lifecycle](irving-lifecycle)
 	1. [Debugging Tips](debugging-tips)
-1. Components API
-	1. [Overview/Intro](Components-API)
+1. [Components API](Components-API)
 	1. [Component Mapping](component-mapping)
 	1. [Default Core Components](core-components)
 1. [Irving Core]()
