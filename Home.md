@@ -7,14 +7,4 @@ By using a robust API with a simple routing strategy, Irving allows quick and ea
 
 # Why Irving?
 
-# How does it work?
-
-
-### Irving Core
-Irving core is an isomorphic node application, ready to act as your site's frontend.
-* Server side rendering
-* Error handling
-* Support for the Irving component API
-
-# Lifecycle
-When a user hits an endpoint in Irving, the application fires a request to the CMS' API. The response is parsed by Irving and displayed to the user as rendered React components.
+# Why not Next.js or Gatsby?
