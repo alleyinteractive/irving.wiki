@@ -14,7 +14,7 @@ Static assets such as svgs, fonts, and style mixins.
 
 
 ## Components
-Core Irving components. Eventually set to be refactored into a standalone NPM package.
+Core Irving components. Eventually set to be refactored into a standalone NPM package. Each component will have its' own documentation within the code.
 
 Some noteworthy components to flag,
 
@@ -55,7 +55,17 @@ TBD.
 
 
 ## Config
-
+* [css](https://github.com/alleyinteractive/irving/tree/production/config/css)
+* [webpack](https://github.com/alleyinteractive/irving/tree/production/config/webpack)
+* [componentMap.js](https://github.com/alleyinteractive/irving/blob/production/config/componentMap.js)
+* [constants.js](https://github.com/alleyinteractive/irving/blob/production/config/constants.js)
+* [html.js](https://github.com/alleyinteractive/irving/blob/production/config/html.js)
+* [jest.setup.js](https://github.com/alleyinteractive/irving/blob/production/config/jest.setup.js)
+* [paths.js](https://github.com/alleyinteractive/irving/blob/production/config/paths.js)
+* [postcss.config.js](https://github.com/alleyinteractive/irving/blob/production/config/postcss.config.js)
+* [styleguide.config.js](https://github.com/alleyinteractive/irving/blob/production/config/styleguide.config.js)
+* [stylelint.config.js](https://github.com/alleyinteractive/irving/blob/production/config/stylelint.config.js)
+* [webpack.config.js](https://github.com/alleyinteractive/irving/blob/production/config/webpack.config.js)
 
 
 ## Documentation
