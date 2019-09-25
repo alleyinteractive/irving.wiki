@@ -1,12 +1,8 @@
 # Top level Directories
-## [Actions](https://github.com/alleyinteractive/irving/tree/production/actions)
-## Assets
-Static assets such as svgs, fonts, and style mixins.
-
-## Client
-
-
-## Components
+### [Actions](https://github.com/alleyinteractive/irving/tree/production/actions) - Redux actions.
+### [Assets](https://github.com/alleyinteractive/irving/tree/production/assets) - Static assets such as svgs, fonts, and style mixins.
+### Client
+### [Components](https://github.com/alleyinteractive/irving/tree/production/assets) - Components.
 Core Irving components. Eventually set to be refactored into a standalone NPM package. Each component will have its' own documentation within the code.
 
 Some noteworthy components to flag,
