@@ -11,13 +11,44 @@ Contains [Redux actions](https://redux.js.org/basics/actions).
 Static assets such as svgs, fonts, and style mixins.
 
 ## Client
+
+
 ## Components
+Core Irving components. Eventually set to be refactored into a standalone NPM package.
+
+Some noteworthy components to flag,
+* [Connected Root](https://github.com/alleyinteractive/irving/tree/production/components/connectedRoot)
+* [Error Boundary](https://github.com/alleyinteractive/irving/tree/production/components/errorBoundary)
+* [Error Message](https://github.com/alleyinteractive/irving/tree/production/components/errorMessage)
+* [Not Configured](https://github.com/alleyinteractive/irving/tree/production/components/notConfigured(
+* [Placeholder](https://github.com/alleyinteractive/irving/tree/production/components/placeholder)
+* [Placeholder Loading](https://github.com/alleyinteractive/irving/tree/production/components/placeholderLoading)
+* [Root Providers](https://github.com/alleyinteractive/irving/tree/production/components/rootProviders)
+
+
 ## Config
+
+
 ## Documentation
+
+
 ## Hooks
+
+
 ## Reducers
+
+
 ## Sagas
+
+
 ## Selectors
+
+
 ## Services
+
+
 ## Styleguide
+
+
 ## Utils
+
