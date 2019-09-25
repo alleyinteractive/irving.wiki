@@ -7,7 +7,7 @@ Table of Contents
 	1. [Creating a Project](Creating-a-Project)
 	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
 	1. [Debugging Tips](debugging-tips)
-1. [Irving APIs]
+1. [Irving APIs](Irving-APIs)
 	1. [Components API](Components-API)
 		1. [Component Mapping](component-mapping)
 		1. [Default Core Components](core-components)
@@ -17,7 +17,7 @@ Table of Contents
 	1. [Irving Structure](Understanding-Irving's-Code-Structure)
 	1. [Server/Express](Irving's-Server)
 	1. [Server Side/Isomorphic Rendering](Isomorphic-Rendering)
-1. [Irving Features]()
+1. [Irving Features](Features)
 	1. [Accessibility](accessibility)
 	1. [Auth](authentication)
 	1. [Caching](caching)
