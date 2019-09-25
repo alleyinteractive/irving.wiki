@@ -1,4 +1,17 @@
-# Top level Directories
+**Root Files**
+* .editorconfig - Configuration for 
+* .eslintignore - 
+* .eslintrc.json - 
+* .gitignore - 
+* .travis.yml - 
+* README.md - 
+* babel.config.js - 
+* jest.config.js - 
+* nodemon.js - 
+* package-lock.json - 
+* package.json - 
+
+**Root Folders**
 * [Actions](https://github.com/alleyinteractive/irving/tree/production/actions) - Redux actions.
 * [Assets](https://github.com/alleyinteractive/irving/tree/production/assets) - Static assets such as svgs, fonts, and style mixins.
 * [Client](https://github.com/alleyinteractive/irving/tree/production/client) - App hydration.
