@@ -11,6 +11,7 @@ Table of Contents
 	1. [Component Mapping](component-mapping)
 	1. [Default Core Components](core-components)
 1. [Irving Core](Irving-Core)
+	1. [Irving Structure](Understanding-Irving's-Code-Structure)
 	1. [Server/Express](Irving's-Server)
 	1. [Server Side/Isomorphic Rendering](Isomorphic-Rendering)
 1. [Irving Features]()
