@@ -1,15 +1,15 @@
 **Root Files**
-* .editorconfig - Configuration for 
-* .eslintignore - 
-* .eslintrc.json - 
-* .gitignore - 
-* .travis.yml - 
-* README.md - 
-* babel.config.js - 
-* jest.config.js - 
-* nodemon.js - 
-* package-lock.json - 
-* package.json - 
+* .editorconfig - [Editor config](https://editorconfig.org).
+* .eslintignore - Files for ESLint to ignore.
+* .eslintrc.json - [ESLint config](https://eslint.org/docs/user-guide/configuring).
+* .gitignore - Files for Git to ignore.
+* .travis.yml - [Travis CI](http://travis-ci.com) configuration.
+* README.md - Intro doc.
+* babel.config.js - [Babel config](https://babeljs.io).
+* jest.config.js - [Jest config](https://jestjs.io).
+* nodemon.js - [Nodemon setup](https://nodemon.io).
+* package-lock.json - [NPM Package Lock](https://docs.npmjs.com/files/package-lock.json).
+* package.json - [NPM packages](https://www.npmjs.com).
 
 **Root Folders**
 * [Actions](https://github.com/alleyinteractive/irving/tree/production/actions) - Redux actions.
