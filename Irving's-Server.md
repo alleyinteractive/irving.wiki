@@ -1,0 +1,1 @@
+The purpose of this doc is to understand how the Express server is setup and works.
