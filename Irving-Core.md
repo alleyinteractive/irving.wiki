@@ -1,5 +1,4 @@
-# Request Flow
-[Diagram](https://drive.google.com/open?id=1nRoICa0niPGIsP-YmyeCB_GhnHF3d3YM)
+The purpose of this doc is to understand what's happening under the hood in Irving Core.
 
 # Redux.js
 We use [Redux.js](https://github.com/reduxjs/redux) to contain the application's state and leverage its API for introducing changes and selecting values in a consistent manner. The primary state fields include the current route data and the data components for each visited URL path. Various global stateful UI elements, such as loading indicators and modals, are also represented within the Redux.js state.
