@@ -55,6 +55,8 @@ TBD.
 
 
 ## Config
+These files and folders store various configurations. Uses include tooling like styling, building, and testing, as well as exported helpers, such as HTML whitelists, system paths, and the component map.
+
 * [css](https://github.com/alleyinteractive/irving/tree/production/config/css) - Various global CSS configurations. Exports CSS variables and mixins for animations, breakpoints, colors, fonts, layouts, and ui.
 * [webpack](https://github.com/alleyinteractive/irving/tree/production/config/webpack) - Webpack configuration files, united by `webpack.config.js`.
 * [componentMap.js](https://github.com/alleyinteractive/irving/blob/production/config/componentMap.js) - Maps api components to React components. See [Components API](Components-API) for more information.
