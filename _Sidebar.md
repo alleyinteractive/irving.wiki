@@ -28,6 +28,7 @@ Table of Contents
 	1. [New Relic](Setting-up-New-Relic)
 	1. [Proxying](Proxying-Requests)
 	1. [SEO](Search-Engine-Optimization-Considerations)
+	1. [Styleguide](Styleguide)
 	1. [Styling Components](Styling-Components)
 1. [Irving Libraries](core-libraries)
 	1. [Persistent Audio Player](persistent-audio-player)
