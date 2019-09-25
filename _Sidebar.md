@@ -20,6 +20,7 @@ Table of Contents
 1. [Irving Features](Features)
 	1. [Accessibility](accessibility)
 	1. [Auth](authentication)
+	1. [Async Data Loading](Async-Data-Loading)
 	1. [Caching](caching)
 	1. [Integrating JS libraries](3rd-party-integrations)
 	1. [Internationalization](internationalization)
