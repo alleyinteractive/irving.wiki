@@ -3,6 +3,7 @@ Table of Contents
 
 1. [What is Irving?](what-is-irving)
 1. [Why Irving?](why-use-irving)
+1. [Understanding Irving's Code Structure](Understanding-Irving's-Code-Structure)
 1. Getting Started
 	1. [Creating a Project](Creating-a-Project)
 	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
