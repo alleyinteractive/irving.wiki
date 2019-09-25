@@ -1,7 +1,7 @@
 # Top level Directories
 * [Actions](https://github.com/alleyinteractive/irving/tree/production/actions) - Redux actions.
 * [Assets](https://github.com/alleyinteractive/irving/tree/production/assets) - Static assets such as svgs, fonts, and style mixins.
-* [Client](https://github.com/alleyinteractive/irving/tree/production/hookshttps://github.com/alleyinteractive/irving/tree/production/client)
+* [Client](https://github.com/alleyinteractive/irving/tree/production/client) - App hydration.
 * [Components](https://github.com/alleyinteractive/irving/tree/production/assets) - Components.
 * [Config](https://github.com/alleyinteractive/irving/tree/production/config) - Configuration files.
 * [Documentation](https://github.com/alleyinteractive/irving/tree/production/documentation) - Former start of documentation. This wiki is replacing it.
