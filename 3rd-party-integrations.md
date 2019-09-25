@@ -1,0 +1,1 @@
+The purpose of this page is to document how 3rd party JS integrations can be approached.
