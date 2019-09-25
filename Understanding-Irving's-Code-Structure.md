@@ -17,16 +17,45 @@ Static assets such as svgs, fonts, and style mixins.
 Core Irving components. Eventually set to be refactored into a standalone NPM package.
 
 Some noteworthy components to flag,
-* [Connected Root](https://github.com/alleyinteractive/irving/tree/production/components/connectedRoot)
-* [Error Boundary](https://github.com/alleyinteractive/irving/tree/production/components/errorBoundary)
-* [Error Message](https://github.com/alleyinteractive/irving/tree/production/components/errorMessage)
-* [Not Configured](https://github.com/alleyinteractive/irving/tree/production/components/notConfigured(
-* [Placeholder](https://github.com/alleyinteractive/irving/tree/production/components/placeholder)
-* [Placeholder Loading](https://github.com/alleyinteractive/irving/tree/production/components/placeholderLoading)
-* [Root Providers](https://github.com/alleyinteractive/irving/tree/production/components/rootProviders)
+
+### [Connected Root](https://github.com/alleyinteractive/irving/tree/production/components/connectedRoot)
+Responsible for collection root-level components from state, converting those components and their children into React Elements, and rendering the resulting component tree. Every component (including root components and their children) require three properties:
+* **name:** hyphen-separated name of the component (could also be called a slug).
+* **config:** arbitrary object of properties required for rendering the component.
+* **children** array of child component configurations.
+
+### [Error Boundary](https://github.com/alleyinteractive/irving/tree/production/components/errorBoundary)
+React [ErrorBoundary](https://reactjs.org/docs/error-boundaries.html) for Irving. This will display the `<ErrorMessage />` component if an unknown error occurs.
+### [Error Message](https://github.com/alleyinteractive/irving/tree/production/components/errorMessage)
+### [Not Configured](https://github.com/alleyinteractive/irving/tree/production/components/notConfigure)
+Default component that will display if a component `name` string is provided, but does not have a corresponding key/entry in `config/componentMap.js`.
+
+```js
+<NotConfigured name="component-name">Test</NotConfigured>
+```
+
+### [Placeholder](https://github.com/alleyinteractive/irving/tree/production/components/placeholder)
+General-purpose placeholder element for use when a React component has not been built yet, but the API has that component configured. This component will display a representation of the name and config properties for the component, making it easy to get a sense of the component structure without the final product being built.
+
+```js
+<Placeholder
+    componentName="component-name"
+    testPropOne="this is a test prop that will appear in the config"
+    testPropTwo="this is another test prop"
+>
+    <span>Parturient arcu habitasse hendrerit sociosqu</span>
+</Placeholder>
+````
+
+### [Placeholder Loading](https://github.com/alleyinteractive/irving/tree/production/components/placeholderLoading)
+Simple component intended to indicate to users that the page is in the process of loading. It is used in combination with the `withLoader` HOC to connect to redux state. Modify/update this component to indicate different loading states.
+
+### [Root Providers](https://github.com/alleyinteractive/irving/tree/production/components/rootProviders)
+TBD.
 
 
 ## Config
+
 
 
 ## Documentation
