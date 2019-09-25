@@ -1,4 +1,5 @@
 **Root Files**
+These are mostly config files.
 * .editorconfig - [Editor config](https://editorconfig.org).
 * .eslintignore - Files for ESLint to ignore.
 * .eslintrc.json - [ESLint config](https://eslint.org/docs/user-guide/configuring).
@@ -12,6 +13,7 @@
 * package.json - [NPM packages](https://www.npmjs.com).
 
 **Root Folders**
+Each folder has a readme with more specific information.
 * [Actions](https://github.com/alleyinteractive/irving/tree/production/actions) - Redux actions.
 * [Assets](https://github.com/alleyinteractive/irving/tree/production/assets) - Static assets such as svgs, fonts, and style mixins.
 * [Client](https://github.com/alleyinteractive/irving/tree/production/client) - App hydration.
