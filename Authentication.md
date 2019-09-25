@@ -1,3 +1,1 @@
-# Basic Auth
-# Cookies
-# JWT
+There is not currently any authentication baked into Irving, however component API requests do pass along cookies.
