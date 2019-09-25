@@ -1,4 +1,4 @@
-**Root Files**
+### Root Files
 These are mostly config files.
 * .editorconfig - [Editor config](https://editorconfig.org).
 * .eslintignore - Files for ESLint to ignore.
@@ -12,7 +12,7 @@ These are mostly config files.
 * package-lock.json - [NPM Package Lock](https://docs.npmjs.com/files/package-lock.json).
 * package.json - [NPM packages](https://www.npmjs.com).
 
-**Root Folders**
+### Root Folders
 Each folder has a readme with more specific information.
 * [Actions](https://github.com/alleyinteractive/irving/tree/production/actions) - Redux actions.
 * [Assets](https://github.com/alleyinteractive/irving/tree/production/assets) - Static assets such as svgs, fonts, and style mixins.
