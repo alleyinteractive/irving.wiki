@@ -4,8 +4,8 @@ Table of Contents
 1. [What is Irving?](what-is-irving)
 1. [Why Irving?](why-use-irving)
 1. Getting Started
-	1. [Creating a Project](creating-a-project)
-	1. [Irving Request Lifecycle](irving-lifecycle)
+	1. [Creating a Project](Creating-a-Project)
+	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
 	1. [Debugging Tips](debugging-tips)
 1. [Components API](Components-API)
 	1. [Component Mapping](component-mapping)
