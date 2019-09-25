@@ -6,6 +6,7 @@ Table of Contents
 1. [Understanding Irving's Code Structure](Understanding-Irving's-Code-Structure)
 1. Getting Started
 	1. [Creating a Project](Creating-a-Project)
+	1. [Environment Variables](Environment-Variables)
 	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
 	1. [Debugging Tips](debugging-tips)
 1. [Irving APIs](Irving-APIs)
