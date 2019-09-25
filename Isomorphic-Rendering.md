@@ -1,0 +1,1 @@
+The purpose of this doc is to explain Isomorphic rendering and how it works in Irving Core.
