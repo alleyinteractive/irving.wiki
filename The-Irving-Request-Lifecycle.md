@@ -20,6 +20,6 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 * `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/posts/lorem-ipsum`)
 * Response data from your CMS is merged into redux state.
 * App is re-rendered using new data.
-* Users sees the rendered HTML for `posts/lorem-ipsum`
+* Users sees the rendered HTML for `/posts/lorem-ipsum`
 
 As you can see, the pathway for initial requests is significantly longer than that of subsequent requests. This is one of the primary performance advantages for Irving over a more traditionally-rendered app.
