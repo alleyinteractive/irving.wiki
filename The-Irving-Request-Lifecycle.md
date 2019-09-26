@@ -6,7 +6,7 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 ## Request 1 (external URL, rendered server-side)
 * User enters `example.com` into their URL bar
 * User request hits the Irving node server
-* [express.js](https://expressjs.com/) handles the request. Note: _all_ requests are handled the same way by express, actual path-based routing is offloaded to your CMS.
+* [express.js](https://expressjs.com/) handles the request. Note: _all_ requests are handled the same way by express, actual path-based routing is offloaded to your CMS. For more info see the [server docs](https://github.com/alleyinteractive/irving/wiki/Irving%27s-Server)
 * Express passes off the request into Irving's `serverRenderer` function.
 * `serverRenderer` triggers a [`history.push`](https://www.npmjs.com/package/history) call, which in turn dispatches a `LOCATION_CHANGE` action.
 * `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/`).
