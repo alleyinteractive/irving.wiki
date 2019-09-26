@@ -40,4 +40,6 @@ The components API is a generic structure for describing what should be rendered
 The `context` query parameter
 *Site* used as a flag to instruct the API that this is an initial site load and defaults should be returned.
 
-# Designing an API
+## Redirects
+
+## Providers
