@@ -3,7 +3,7 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 # Request Flow
 [Diagram](https://drive.google.com/open?id=1nRoICa0niPGIsP-YmyeCB_GhnHF3d3YM)
 
-## Request 1 (External URL, server-side rendered)
+## Request 1 (external URL, rendered server-side)
 * User enters `example.com` into their URL bar
 * User request hits the Irving node server
 * [express.js](https://expressjs.com/) handles the request. Note: _all_ requests are handled the same way by express, actual path-based routing is offloaded to your CMS.
@@ -13,7 +13,7 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 * `serverRenderer` uses the initial redux state to render a `.ejs` template for either an error (if an error occurs at the node/express level) or the app. This render includes a variable on `window` containing the initial state of the app.
 * User gets the rendered HTML for `example.com`
 
-## Request 2
+## Request 2 (internal URL, rendered client-side)
 * User clicks on a link leading to `/posts/lorem-ipsum` within `example.com`
 * Irving triggers a (`history.push`)[https://www.npmjs.com/package/history], which in turn dispatches a `LOCATION_CHANGE` action.
 * `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/posts/lorem-ipsum`)
