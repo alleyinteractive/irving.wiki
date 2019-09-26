@@ -8,7 +8,7 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 * User request hits the Irving node server
 * [express.js](https://expressjs.com/) handles the request. Note: _all_ requests are handled the same way by express, actual path-based routing is offloaded to your CMS.
 * Express passes off the request into Irving's `serverRenderer` function.
-* `serverRenderer` triggers a (`history.push`)[https://www.npmjs.com/package/history] call, which in turn dispatches a `LOCATION_CHANGE` action.
+* `serverRenderer` triggers a [`history.push`](https://www.npmjs.com/package/history) call, which in turn dispatches a `LOCATION_CHANGE` action.
 * `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/`).
 * Response data from your CMS is merged into redux state and passed into the app to be rendered.
 * `serverRenderer` uses the initial redux state to render a `.ejs` template for either an error (if an error occurs at the node/express level) or the app. This render includes a variable on `window` containing the initial state of the app.
@@ -16,7 +16,7 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 
 ## Request 2 (internal URL, rendered client-side)
 * User clicks on a link leading to `/posts/lorem-ipsum` within `example.com`
-* Irving triggers a (`history.push`)[https://www.npmjs.com/package/history], which in turn dispatches a `LOCATION_CHANGE` action.
+* Irving triggers a [`history.push`](https://www.npmjs.com/package/history), which in turn dispatches a `LOCATION_CHANGE` action.
 * `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/posts/lorem-ipsum`)
 * Response data from your CMS is merged into redux state.
 * App is re-rendered using new data.
