@@ -9,7 +9,8 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 * [express.js](https://expressjs.com/) handles the request. Note: _all_ requests are handled the same way by express, actual path-based routing is offloaded to your CMS.
 * Express passes off the request into Irving's `serverRenderer` function.
 * `serverRenderer` triggers a (`history.push`)[https://www.npmjs.com/package/history] call, which in turn dispatches a `LOCATION_CHANGE` action.
-* `LOCATION_CHANGE` action is passed to `redux-saga` to handle the initial request to your CMS. The resulting data is passed to redux, then back to `serverRenderer`.
+* `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/`).
+* Response data from your CMS is merged into redux state and passed into the app to be rendered.
 * `serverRenderer` uses the initial redux state to render a `.ejs` template for either an error (if an error occurs at the node/express level) or the app. This render includes a variable on `window` containing the initial state of the app.
 * User gets the rendered HTML for `example.com`
 
@@ -17,7 +18,8 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 * User clicks on a link leading to `/posts/lorem-ipsum` within `example.com`
 * Irving triggers a (`history.push`)[https://www.npmjs.com/package/history], which in turn dispatches a `LOCATION_CHANGE` action.
 * `redux-saga` picks up the `LOCATION_CHANGE` action and handles a request to your CMS containing the requested path (`/posts/lorem-ipsum`)
-* Response data from your CMS is merged into redux state and passed into the app to be rendered.
+* Response data from your CMS is merged into redux state.
+* App is re-rendered using new data.
 * Users sees the rendered HTML for `posts/lorem-ipsum`
 
 As you can see, the pathway for initial requests is significantly longer than that of subsequent requests. This is one of the primary performance advantages for Irving over a more traditionally-rendered app.
