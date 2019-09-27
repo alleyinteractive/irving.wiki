@@ -1,3 +1,7 @@
-Irving is an isomorphically-rendered app, meaning it can be rendered both server- client-side, which affords it many advantages over an app rendered only on the client side. Some of the advantages to isomorphic rendering are:
+# What is isomorphic rendering?
+Isomorphically-rendered apps run roughly the same code on both the servers side (node) and the client side (your web browser). This means they can render any give page in either environment or both.
+
+# Why use isomorphic rendering?
+Isomorphic rendering affords Irving many advantages over an app rendered only on the client or server side. Some of the advantages are:
 - **SEO:** You only have to worry about the standard SEO concerns. Google (and other search engines') crawler bots are capable of parsing JavaScript, but they're not perfect. Isomorphic rendering means that any page can be rendered by the server and returned as static HTML, just like if you were using your CMS' built-in templating and rendering engine. This means you can focus on making your pages SEO-friendly with no added complications.
-- **Performance:** Pages throughout the site load very efficiently. Irving's server will bootstrap the app with an initial payload of markup and component state. After this bootstrapping process, only the changes between one page and another will need to be handled—and can be handled without a page refresh. What this means for your users is a fast, app-like experience navigating through your site.
+- **Performance:** Pages throughout the site load very efficiently. Irving's server will bootstrap the app with an initial payload of markup and app state. After this bootstrapping process, only the changes between one page and another will need to be handled—and Irving can do so without a page refresh. What this means for your users is a fast, app-like experience navigating through your site.
