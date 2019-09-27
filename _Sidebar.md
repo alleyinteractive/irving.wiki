@@ -1,9 +1,9 @@
-Table of Contents
+Documentation
 =================
 
-1. [What is Irving?](what-is-irving)
+1. [Introduction](what-is-irving)
 1. [Why Irving?](why-use-irving)
-1. Getting Started
+1. Quick Start
 	1. [Creating a Project](Creating-a-Project)
 	1. [Environment Variables](Environment-Variables)
 	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
