@@ -3,6 +3,6 @@ At its core, Irving is an app built in Express and React to help you render your
 
 ## What's in the box?
 - Check out the [Irving Core](https://github.com/alleyinteractive/irving/wiki/Irving-Core) section to learn more about what comes with the core Irving app.
-- Check out the [Irving Features](https://github.com/alleyinteractive/irving/wiki/Irving-Features) section to see more about peripheral features and helpers in Irving.
+- Check out the [Irving Features](https://github.com/alleyinteractive/irving/wiki/Features) section to see more about peripheral features and helpers in Irving.
 
 
