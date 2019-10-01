@@ -29,6 +29,7 @@ Documentation
 	1. [Async Data Loading](Async-Data-Loading)
 	1. [Caching](Caching)
 	1. [Forms](Forms)
+	1. [HTTPS](HTTPS)
 	1. [Integrating JS libraries](3rd-party-integrations)
 	1. [Internationalization](internationalization)
 	1. [Proxying](Proxying-Requests)
