@@ -2,7 +2,7 @@ Documentation
 =================
 
 1. [Introduction](what-is-irving)
-	1. [Why Irving?](why-use-irving)
+	1. [Why Irving?](why-use-irving?)
 1. [Quick Start](Quick-Start)
 1. [Tutorials](Tutorials)
 	1. [Setting up a New Project](Setting-up-a-New-Project)
