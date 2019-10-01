@@ -1,5 +1,3 @@
-# Why Irving?
-
 * Irving offloads as much as possible to what you know best—your CMS.
 * Irving doesn't care about your routing—it only cares about what components to render.
 * Irving is opinionated about its API. You don't have to do the extensive research and work to decide on how your data should be structured.
