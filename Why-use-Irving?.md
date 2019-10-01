@@ -1,11 +1,15 @@
 ## Easy to get up and running
-* Irving offloads as much as possible to what you know best—your CMS.
-* Irving is only concerned about components, so no need for additional tooling like GraphQL. Despite all of GraphQL's benefits, it requires a significant amount of research and overhead to learn the language and patterns and set up a GraphQL server.
-* Irving doesn't care about your routing. All routing responsibility is offloaded to your CMS, which probably does it better.
+* Irving offloads as much as possible to what you know best: your CMS.
+* Irving doesn't care about your routing—it passes a path back to your CMS so you can handle routing however you see fit.
+* Irving is responsible for rendering components and not much else, meaning many of the peripheral packages that other frameworks require are not necessary.
 
-## Easy to get and manager your app data.
-* Irving is opinionated about its API. You don't have to do the extensive research and work to decide on how your data should be structured.
-* Comparatively simple development experience. If you know Express, Webpack, and React you should be able to understand the structure of Irving without too much effort, unlike Next or Gatsby.
+## Easy to get and manage your app data.
+* You build and query your data in the way you (or your CMS) sees fit. No need to learn or host a new query language or interface like GraphQL.
+* Irving has an opinionated but simple API. You don't have to do the extensive research and work to decide on how your data should be structured—you only need three fields (name, config, and children).
+
+## Easy to extend
+* Irving has a comparatively simple development experience. If you know Express, Webpack, and React you should be able to understand the structure of Irving without too much effort.
+* Adding your own components is a snap—just create your component and add it to Irving's internal mapping of API names to React Components.
 * A library of standardized components meant to mimic atomic design. Easily reuse across projects, and the components library in Irving will continue to grow.
 
 ### WordPress Integration
