@@ -18,6 +18,7 @@
 
 # Frequently Asked Questions
 > Why use node and express instead of a React SPA rendered in WordPress?
+
 Because we want server side rendering. [Docs](Isomorphic-Rendering)
 
 > Tbd.
