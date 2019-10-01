@@ -1,3 +1,7 @@
+# Why Irving?
+
+# Why not Next.js or Gatsby?
+
 Some notes on this, need to be filled in:
 
 - Irving offloads as much as possible to what you know best—your CMS.
