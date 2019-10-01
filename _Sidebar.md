@@ -7,6 +7,7 @@ Documentation
 1. [Tutorials](Tutorials)
 	1. [Setting up a New Project](Setting-up-a-New-Project)
 	1. [Creating a Component](Creating-a-Component)
+	1. [Using WordPress](Using-WordPress)
 	1. [Debugging Tips](debugging-tips)
 1. [Irving APIs](Irving-APIs)
 	1. [Components API](Components-API)
