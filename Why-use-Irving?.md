@@ -3,7 +3,7 @@
 * Irving doesn't care about your routing—it passes a path back to your CMS so you can handle routing however you see fit.
 * Irving is responsible for rendering components and not much else, meaning many of the peripheral packages that other frameworks require are not necessary.
 
-## Easy to get and manage your app data.
+## Easy to query and manage your app data.
 * You build and query your data in the way you (or your CMS) sees fit. No need to learn or host a new query language or interface like GraphQL.
 * Irving has an opinionated but simple API. You don't have to do the extensive research and work to decide on how your data should be structured—you only need three fields (name, config, and children).
 
