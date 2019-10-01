@@ -4,7 +4,7 @@
 * Irving is responsible for rendering components and not much else, meaning many of the peripheral packages that other frameworks require are not necessary.
 
 ## Easy to query and manage your app data.
-* You build and query your data in the way you (or your CMS) sees fit. No need to learn or host a new query language or interface like GraphQL.
+* You build and query your data in the way you (or your CMS) sees fit. No need to learn or host a new query language or interface like GraphQL. Despite all the benefits of GraphQL, it can mean a significant cost in research and development overhead.
 * Irving has an opinionated but simple API. You don't have to do the extensive research and work to decide on how your data should be structured—you only need three fields (name, config, and children).
 
 ## Easy to extend
