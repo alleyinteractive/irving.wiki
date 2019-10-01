@@ -17,7 +17,7 @@
 * Persistent Audio Player
 
 # Frequently Asked Questions
-> Why use node and express instead of a React SPA rendered in WordPress?
+> Why use node and express instead of a React SPA rendered in WordPress (or your CMS of choice)?
 
 Because we want server side rendering. [Docs](Isomorphic-Rendering)
 
