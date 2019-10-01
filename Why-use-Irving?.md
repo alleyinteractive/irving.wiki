@@ -12,7 +12,8 @@
 * Adding your own components is a snap—just create your component and add it to Irving's internal mapping of API names to React Components.
 * A library of standardized components meant to mimic atomic design. Easily reuse across projects, and the components library in Irving will continue to grow.
 
-### WordPress Integration
+## WordPress Integration
+Irving is designed to work with any backend that can provide data on a JSON format, but our WordPress integration is currently our most robust and well-tested.
 
 ### Performance
 
