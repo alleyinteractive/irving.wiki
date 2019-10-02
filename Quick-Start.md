@@ -8,7 +8,7 @@ Clone or fork this repo to your local environment. We recommend using a pattern 
 
 Download and install the [WP-Irving plugin](https://github.com/alleyinteractive/wp-irving). Once installed and activated, your WordPress install will have access to the [Irving APIs](https://github.com/alleyinteractive/wp-irving/wiki/Apis).
 
-WP Irving has a filter which allows you to modify the endpoint output. Read more about getting started with the [Components API](https://github.com/alleyinteractive/wp-irving/wiki/Components-Api) and [routing documentation](https://github.com/alleyinteractive/wp-irving/wiki/Routing).
+WP Irving has a filter which allows you to modify the endpoint output. Read more about getting started with the [Components API](https://github.com/alleyinteractive/wp-irving/wiki/Components-Api) and [routing documentation](https://github.com/alleyinteractive/wp-irving/wiki/Routing), and check out the [WP Irving Quick Start guide](https://github.com/alleyinteractive/wp-irving/wiki/Quick-Start).
 
 ## Setting up environment variables
 [Full documentation about environment variables](Environment-Variables).
