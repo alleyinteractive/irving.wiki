@@ -10,7 +10,9 @@ Download and install the [WP-Irving plugin](https://github.com/alleyinteractive/
 
 WP Irving has a filter which allows you to modify the endpoint output. Read more about getting started with the [Components API](https://github.com/alleyinteractive/wp-irving/wiki/Components-Api) and [routing documentation](https://github.com/alleyinteractive/wp-irving/wiki/Routing).
 
-## Point Irving to your WordPress install
+## Setting up environment variables
+[Full documentation about environment variables](Environment-Variables).
+
 Irving needs to be pointed to the WP Irving endpoint. This can be done with environment variables. Create a new file `.env` in your root `project-irving` directory with the following values.
 
 The following are required for Irving core to work,
@@ -19,8 +21,6 @@ The following are required for Irving core to work,
 
 Debugging isn't required, but it is useful when developing.
 * `DEBUG=render:*,server:*,services:*,components,sagas:*`
-
-Read more about [environment variables](Environment-Variables).
 
 ## Install Node, NPM, and Irving
 Install [node LTS](https://nodejs.org/en/) and NPM (comes with node). Once ready, navigate to your cloned Irving directory and run `npm install`.
