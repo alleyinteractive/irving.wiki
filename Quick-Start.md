@@ -1,22 +1,26 @@
 The purpose of this doc is to provide a 5-min setup guide for getting a new project started on Irving and WP-Irving.
 
 ## Clone or fork Irving
-Clone or fork the Irving github repo.
-
-## Setup a local WordPress install
-We recommend using [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), [Docker](https://docs.docker.com/compose/wordpress/) or [Lando](https://github.com/lando/lando/tree/master/examples/wordpress)
+Clone or fork this repo to your local environment. We recommend using a pattern like `project` and `project-irving` to differentiate between you data layer/CMS, and Irving core.
 
 ## Install and activate the [`wp-irving`](https://github.com/alleyinteractive/wp-irving) plugin
-Once you've installed the plugin, you can pass some data to the Irving endpoint. Use the [`wp_irving_components_route`](https://github.com/alleyinteractive/wp-irving/blob/96d0871af576d4093593f43817eb7bd3e5a950f7/inc/endpoints/class-components-endpoint.php#L164) filter to set up a function that will route your app and pass along data to the Irving API endpoint. More docs about how this should be structured can be found in the [`wp-irving` wiki](https://github.com/alleyinteractive/wp-irving/wiki)
+(For this section, we're assuming you already have a WordPress install setup and ready to act as your data layer/CMS for Irving) we recommend using [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), [Docker](https://docs.docker.com/compose/wordpress/) or [Lando](https://github.com/lando/lando/tree/master/examples/wordpress)).
+
+Download and install the [WP-Irving plugin](https://github.com/alleyinteractive/wp-irving). Once installed and activated, your WordPress install will have access to the [Irving APIs](https://github.com/alleyinteractive/wp-irving/wiki/Apis).
+
+WP Irving has a filter which allows you to modify the endpoint output. Read more about getting started with the [Components API](https://github.com/alleyinteractive/wp-irving/wiki/Components-Api) and [routing documentation](https://github.com/alleyinteractive/wp-irving/wiki/Routing).
 
 ## Point Irving to your WordPress install
-Setup environment vars and point them to your WordPress install. The main variables you will need are:
-```
-ROOT_URL=http://localhost:3001
-API_ROOT_URL=http://my-local-wordpress.dev/wp-json/irving/v1
-DEBUG=render:*,server:*,services:*,components,sagas:*
-```
-The last `DEBUG` variable isn't required, but is useful for debugging your app in development mode. Note the values of all these variables are for example purposes only.
+Irving needs to be pointed to the WP Irving endpoint. This can be done with environment variables. Create a new file `.env` in your root `project-irving` directory with the following values.
+
+The following are required for Irving core to work,
+* `ROOT_URL=http://localhost:3001` - URL where you're serving the Irving node application from. This is Irving's default, but may be different for your local environment.
+* `API_ROOT_URL=http://my-local-wordpress.dev/wp-json/irving/v1` - URL to the WP Irving endpoint.
+
+Debugging isn't required, but it is useful when developing.
+* `DEBUG=render:*,server:*,services:*,components,sagas:*`
+
+Read more about [environment variables](Environment-Variables).
 
 ## Install Node, NPM, and Irving
 Install [node LTS](https://nodejs.org/en/) and NPM (comes with node). Once ready, navigate to your cloned Irving directory and run `npm install`.
