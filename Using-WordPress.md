@@ -1,0 +1,1 @@
+This tutorial explains how WordPress can be used as a data source, and a quick example of getting a component output. Paired w/ the create a component tutorial, I should be able to get spun up quickly. Extensive docs should live in wp-irving and point towards that definitive source.
