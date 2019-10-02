@@ -28,21 +28,30 @@ As an isomorphically-rendered app, Irving is not only SEO friendly but highly pe
 
 ## Frequently Asked Questions
 > Why use node and express instead of a React SPA rendered in WordPress (or your CMS of choice)?
+
 Because we want server side rendering. [Docs](Isomorphic-Rendering)
 
 > Why not Next.js or Gatsby?
+
 Next.js and Gatsby are well-built, well-supported, and easy-to-use tools, but can offer too many options and require too high a learning curve for someone who a) wants to integrate with their existing CMS and b) is more familiar working with said CMS and its associated technology stack. In addition, Gatsby in particular does not scale well in its current iteration.
 
-> Why aren't you using GraphQL
+> Why aren't you using GraphQL?
+
 GraphQL is a powerful tool for structuring (and caching) complex queries. However, it's not a tool that makes sense for Irving currently for a few reasons:
 * Irving is intentionally ignorant of as much as possible. When querying your CMS it will not have any knowledge of what components it needs, meaning it won't know what data to ask for.
 * GraphQL is another layer between you and your CMS and, as such, requires research, learning, hosting ($$$), and configuration. In most cases, we think Irving does just as well without this overhead.
 
 > Why use WordPress with a node app that could easily interface with a more modern backend?
+
 WordPress, despite its age and, as some might say, clunkiness remains the most widely-used CMS on the internet—and for good reason. It's editorial interface is unparalleled in its ease-of-use and familiarity and its community is large and supportive. But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating. Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
 
 > Aren't you sacrificing one of the best parts of WordPress—its enormous library of plugins—by using an app like Irving?
+
 Yes and no. Many plugins that require rendering of markup may be left behind with Irving. However, we've already worked on supporting some of the biggest plugins out there. In addition, Irving can interface with any plugin with a programmatic interface or its own API endpoints.
 
-> What are these WordPress components and why would I use them? I like the way I structure my WordPress templates just fine, thank you.
+> What are these WordPress components (`wp-components`) and why would I use them? I like the way I structure my WordPress templates just fine, thank you.
+WP Components are indeed an optional part of your Irving setup, but we think they will make your life a lot easier. There are several advantages you get from componentizing your WordPress theme:
+* **Higher reusablity:** Any components you build now can be reused elsewhere on the site or in future sites you build.
+* **Higher encapsulation:** Functionality you write for a component will be more isolated, and therefore more easy to find and modify without worrying you'll affect other areas of the site.
+* **Separation of concerns:** similar to the distinction between `react` and `react-dom`, `wp-components` is only concerned with data—it doesn't care about what you do with it. This means you have the option to render your components as JSON for use with Irving, or feed a component's data to a PHP template.
 
