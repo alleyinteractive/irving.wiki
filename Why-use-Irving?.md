@@ -4,8 +4,8 @@
 * Irving is responsible for rendering components and not much else, meaning many of the peripheral packages that other frameworks require are not necessary.
 
 ## Easy to query and manage your app data.
-* You build and query your data in the way you (or your CMS) sees fit. No need to learn or host a new query language or interface, use the tools you know best-Irving only cares about the data.
-* Irving has an opinionated but simple API. You don't have to do the extensive research and work to decide on how your data should be structured—you only need three fields (name, config, and children).
+* You build and query your data in the way you (or your CMS) sees fit. No need to learn or host a new query language or interface, use the tools you know best: Irving only cares about the data.
+* Irving has an opinionated but simple API. You don't have to do the extensive research and work to decide on how your data should be structured: you only need three fields (name, config, and children).
 
 ## Easy to extend
 * Irving has a comparatively simple development experience. If you know Express, Webpack, and React you should be able to understand the structure of Irving without too much effort.
