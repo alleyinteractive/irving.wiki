@@ -45,22 +45,22 @@ That said, we're keeping a close eye on GraphQL (especially on the WordPress sid
 
 > Why use WordPress with a node app that could easily interface with a more modern backend?
 
-WordPress remains the most widely-used CMS on the internet for good reason. Its' editorial interface is unparalleled in its ease of use and familiarity and its community is large and supportive. However, the WordPress thememing system lacks some capabilities where Irving can shine. Performance, Isomorphic Rendering, and features
+WordPress remains the most widely-used CMS on the internet for good reason: the editorial interface is unparalleled in its ease of use and familiarity, and the community is large and supportive. However, the WordPress theming system lacks some capabilities where Irving can shine, namely: Performance, Isomorphic Rendering, and Functionality.
 
-But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating.
+Let's face it: one of the clunkiest parts of WordPress is its frontend. Many modern web technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating.
 
 Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
 
 > Aren't you sacrificing one of the best parts of WordPress—its enormous library of plugins—by using an app like Irving?
 
-Yes and no. Many plugins that require rendering of markup may be left behind with Irving. However, we've already worked on supporting some of the biggest plugins out there. In addition, Irving can interface with any plugin with a programmatic interface or its own API endpoints.
+Yes and no. Many plugins that require rendering of markup may be left behind with Irving. However, we've already worked on supporting some of the biggest plugins out there. In addition, Irving can interface with any plugin implementing a programmatic interface or an API endpoint.
 
 
 > What are these WordPress components (`wp-components`) and why would I use them? I like the way I structure my WordPress templates just fine, thank you.
 
 WP Components are indeed an optional part of your Irving setup, but we think they will make your life a lot easier. There are several advantages you get from componentizing your WordPress theme:
-* **Higher reusablity:** Any components you build now can be reused elsewhere on the site or in future sites you build.
-* **Higher encapsulation:** functionality you write for a component will be more isolated, and therefore more easy to find and modify without worrying you'll affect other areas of the site.
-* **Separation of concerns:** similar to the distinction between `react` and `react-dom`, `wp-components` is only concerned with data—it doesn't care about what you do with it. This means you have the option to render your components as JSON for use with Irving, or feed a component's data to a PHP template.
+* **Higher reusability:** Any components you build now can be reused elsewhere on the site or in future sites you build.
+* **Higher encapsulation:** functionality you write for a component will be more isolated and therefore easier to find and modify without worrying you'll affect other areas of the site.
+* **Separation of concerns:** similar to the distinction between `react` and `react-dom`, `wp-components` is only concerned with data — it doesn't care about what you do with it. This means you have the option to render your components as JSON for use with Irving or feed a component's data to a PHP template.
 * **Modernization:** if for some reason you choose _not_ to use Irving, you can still get many of the optimizations React offers. For example, if you use wp-components in addition to modularized stylesheets, you can know exactly what will be rendered on any give page before the rendering actually happens, allowing you to efficiently create a critical stylesheet on-the-fly.
 
