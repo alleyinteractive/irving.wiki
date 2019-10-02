@@ -4,7 +4,7 @@ The purpose of this doc is to provide a 5-min setup guide for getting a new proj
 Clone or fork this repo to your local environment. We recommend using a pattern like `project` and `project-irving` to differentiate between you data layer/CMS, and Irving core.
 
 ## Install and activate the [`wp-irving`](https://github.com/alleyinteractive/wp-irving) plugin
-(For this section, we're assuming you already have a WordPress install setup and ready to act as your data layer/CMS for Irving) we recommend using [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), [Docker](https://docs.docker.com/compose/wordpress/) or [Lando](https://github.com/lando/lando/tree/master/examples/wordpress)).
+(For this section, we're assuming you already have a WordPress install setup and ready to act as your data layer/CMS for Irving; we recommend using [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), [Docker](https://docs.docker.com/compose/wordpress/) or [Lando](https://github.com/lando/lando/tree/master/examples/wordpress)) for local development.
 
 Download and install the [WP-Irving plugin](https://github.com/alleyinteractive/wp-irving). Once installed and activated, your WordPress install will have access to the [Irving APIs](https://github.com/alleyinteractive/wp-irving/wiki/Apis).
 
