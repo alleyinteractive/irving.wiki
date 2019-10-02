@@ -5,7 +5,7 @@ Documentation
 	1. [Why Irving?](Why-use-Irving%3F)
 1. [Quick Start](Quick-Start)
 1. [Tutorials](Tutorials)
-	1. [Setting up a New Project](Setting-up-a-New-Project)
+	1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
 	1. [Deploying a New Project](Deploying-a-New-Project)
 	1. [Creating a Component](Creating-a-Component)
 	1. [Using WordPress](Using-WordPress)
