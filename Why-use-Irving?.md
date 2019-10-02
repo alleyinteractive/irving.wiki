@@ -54,6 +54,7 @@ Yes and no. Many plugins that require rendering of markup may be left behind wit
 
 WP Components are indeed an optional part of your Irving setup, but we think they will make your life a lot easier. There are several advantages you get from componentizing your WordPress theme:
 * **Higher reusablity:** Any components you build now can be reused elsewhere on the site or in future sites you build.
-* **Higher encapsulation:** Functionality you write for a component will be more isolated, and therefore more easy to find and modify without worrying you'll affect other areas of the site.
+* **Higher encapsulation:** functionality you write for a component will be more isolated, and therefore more easy to find and modify without worrying you'll affect other areas of the site.
 * **Separation of concerns:** similar to the distinction between `react` and `react-dom`, `wp-components` is only concerned with data—it doesn't care about what you do with it. This means you have the option to render your components as JSON for use with Irving, or feed a component's data to a PHP template.
+* **Modernization:** if for some reason you choose _not_ to use Irving, you can still get many of the optimizations React offers. For example, if you use wp-components in addition to modularized stylesheets, you can know exactly what will be rendered on any give page before the rendering actually happens, allowing you to efficiently create a critical stylesheet on-the-fly.
 
