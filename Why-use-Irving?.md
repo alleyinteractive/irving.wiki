@@ -14,7 +14,7 @@
 
 ## WordPress Integration
 Irving is designed to work with any backend that can provide data in a JSON format, but our WordPress integration is currently the most robust and well-tested. We have a library of helpful WordPress components that easily hook into Irving's React equivalents, allowing you to focus on building out the WordPress functionality you need and let Irving worry about efficient rendering. Some of what we've built already:
-* Image component
+* Images
 * Social links and sharing
 * Form handling
 * Persistent Audio Player
