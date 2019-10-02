@@ -39,11 +39,17 @@ Next.js and Gatsby are well-built, well-supported, and easy-to-use tools, but ca
 
 GraphQL is a powerful tool for structuring (and caching) complex queries. However, it's not a tool that makes sense for Irving currently for a few reasons:
 * Irving is intentionally ignorant of as much as possible. When querying your CMS it will not have any knowledge of what components it needs, meaning it won't know what data to ask for.
-* GraphQL is another layer between you and your CMS and, as such, requires research, learning, hosting ($$$), and configuration. In most cases, we think Irving does just as well without this overhead.
+* GraphQL is another layer between you and your CMS and, as such, requires research, learning, hosting ($$$), and configuration.
+
+That said, we're keeping a close eye on GraphQL (especially on the WordPress side) to determine if/when it's an appropriate technology for the Irving ecosystem.
 
 > Why use WordPress with a node app that could easily interface with a more modern backend?
 
-WordPress, despite its age and (some might say) clunkiness, remains the most widely-used CMS on the internet for good reason. It's editorial interface is unparalleled in its ease of use and familiarity and its community is large and supportive. But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating. Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
+WordPress remains the most widely-used CMS on the internet for good reason. Its' editorial interface is unparalleled in its ease of use and familiarity and its community is large and supportive. However, the WordPress thememing system lacks some capabilities where Irving can shine. Performance, Isomorphic Rendering, and features
+
+But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating.
+
+Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
 
 > Aren't you sacrificing one of the best parts of WordPress—its enormous library of plugins—by using an app like Irving?
 
