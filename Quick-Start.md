@@ -7,9 +7,7 @@ Clone or fork the Irving github repo.
 We recommend using [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), [Docker](https://docs.docker.com/compose/wordpress/) or [Lando](https://github.com/lando/lando/tree/master/examples/wordpress)
 
 ## Install and activate the [`wp-irving`](https://github.com/alleyinteractive/wp-irving) plugin
-
-## Pass some data to the Irving endpoint
-Use the [`wp_irving_components_route`](https://github.com/alleyinteractive/wp-irving/blob/master/inc/endpoints/class-components-endpoint.php#L164) action to set up a function that will route your app and pass along data to the Irving API endpoint. More docs about how this should be structured can be found in the [`wp-irving` wiki](https://github.com/alleyinteractive/wp-irving/wiki)
+Once you've installed the plugin, you can pass pass some data to the Irving endpoint. Use the [`wp_irving_components_route`](https://github.com/alleyinteractive/wp-irving/blob/master/inc/endpoints/class-components-endpoint.php#L164) action to set up a function that will route your app and pass along data to the Irving API endpoint. More docs about how this should be structured can be found in the [`wp-irving` wiki](https://github.com/alleyinteractive/wp-irving/wiki)
 
 ## Point Irving to your WordPress install
 Setup environment vars and point them to your WordPress install. The main variables you will need are:
