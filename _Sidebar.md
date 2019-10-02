@@ -4,7 +4,7 @@ Documentation
 1. [Introduction](what-is-irving)
 	1. [Why Irving?](Why-use-Irving%3F)
 1. [Quick Start](Quick-Start)
-1. [Tutorials](Tutorials)
+1. Tutorials
 	1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
 	1. [Deploying a New Project](Deploying-a-New-Project)
 	1. [Creating a Component](Creating-a-Component)
@@ -22,7 +22,7 @@ Documentation
 	1. [Irving Structure](Understanding-Irving's-Code-Structure)
 	1. [Server/Express](Irving's-Server)
 	1. [Server Side/Isomorphic Rendering](Isomorphic-Rendering)
-1. [Irving Features](Features)
+1. Irving Features
 	1. [Accessibility](Accessibility)
 	1. [Application Monitoring](Application-Monitoring)
 		1. [New Relic](Setting-up-New-Relic)
