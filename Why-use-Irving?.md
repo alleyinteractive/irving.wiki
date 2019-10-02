@@ -49,7 +49,9 @@ WordPress, despite its age and, as some might say, clunkiness remains the most w
 
 Yes and no. Many plugins that require rendering of markup may be left behind with Irving. However, we've already worked on supporting some of the biggest plugins out there. In addition, Irving can interface with any plugin with a programmatic interface or its own API endpoints.
 
+
 > What are these WordPress components (`wp-components`) and why would I use them? I like the way I structure my WordPress templates just fine, thank you.
+
 WP Components are indeed an optional part of your Irving setup, but we think they will make your life a lot easier. There are several advantages you get from componentizing your WordPress theme:
 * **Higher reusablity:** Any components you build now can be reused elsewhere on the site or in future sites you build.
 * **Higher encapsulation:** Functionality you write for a component will be more isolated, and therefore more easy to find and modify without worrying you'll affect other areas of the site.
