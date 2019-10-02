@@ -13,20 +13,36 @@
 * A library of standardized components meant to mimic atomic design. Easily reuse across projects, and the components library in Irving will continue to grow.
 
 ## WordPress Integration
-Irving is designed to work with any backend that can provide data on a JSON format, but our WordPress integration is currently our most robust and well-tested.
-
-### Performance
-
-### Robust APIs
-* Default components
+Irving is designed to work with any backend that can provide data in a JSON format, but our WordPress integration is currently the most robust and well-tested. We have a library of helpful WordPress components that easily hook into Irving's React equivalents, allowing you to focus on building out the WordPress functionality you need and let Irving worry about efficient rendering. Some of what we've built already:
+* Image component
+* Social links and sharing
 * Form handling
 * Persistent Audio Player
+* Flexible and extensible methods for adding elements to your document `<head />`
+* Starters for various third-party integrations, including GTM, GA, Parse.ly, and Disqus
+* WordPress previews
+* Gutenberg Blocks
 
-# Frequently Asked Questions
+## Performance
+As an isomorphically-rendered app, Irving is not only SEO friendly but highly performant. Users will get a snappy, app-like experience navigating around a site built with Irving. In addition, Irving will allow you to create highly complex yet performant and engaging UI features, such as a persistent audio player.
+
+## Frequently Asked Questions
 > Why use node and express instead of a React SPA rendered in WordPress (or your CMS of choice)?
-
 Because we want server side rendering. [Docs](Isomorphic-Rendering)
 
-> Tbd.
-
 > Why not Next.js or Gatsby?
+Next.js and Gatsby are well-built, well-supported, and easy-to-use tools, but can offer too many options and require too high a learning curve for someone who a) wants to integrate with their existing CMS and b) is more familiar working with said CMS and its associated technology stack. In addition, Gatsby in particular does not scale well in its current iteration.
+
+> Why aren't you using GraphQL
+GraphQL is a powerful tool for structuring (and caching) complex queries. However, it's not a tool that makes sense for Irving currently for a few reasons:
+* Irving is intentionally ignorant of as much as possible. When querying your CMS it will not have any knowledge of what components it needs, meaning it won't know what data to ask for.
+* GraphQL is another layer between you and your CMS and, as such, requires research, learning, hosting ($$$), and configuration. In most cases, we think Irving does just as well without this overhead.
+
+> Why use WordPress with a node app that could easily interface with a more modern backend?
+WordPress, despite its age and, as some might say, clunkiness remains the most widely-used CMS on the internet—and for good reason. It's editorial interface is unparalleled in its ease-of-use and familiarity and its community is large and supportive. But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating. Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
+
+> Aren't you sacrificing one of the best parts of WordPress—its enormous library of plugins—by using an app like Irving?
+Yes and no. Many plugins that require rendering of markup may be left behind with Irving. However, we've already worked on supporting some of the biggest plugins out there. In addition, Irving can interface with any plugin with a programmatic interface or its own API endpoints.
+
+> What are these WordPress components and why would I use them? I like the way I structure my WordPress templates just fine, thank you.
+
