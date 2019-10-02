@@ -1,0 +1,1 @@
+The purpose of this documentation is to outline how a component is created in Irving and can be mapped. It should be a tutorial to understanding components, how they're structured, and how to render one in Irving.
