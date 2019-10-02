@@ -43,7 +43,7 @@ GraphQL is a powerful tool for structuring (and caching) complex queries. Howeve
 
 > Why use WordPress with a node app that could easily interface with a more modern backend?
 
-WordPress, despite its age and, as some might say, clunkiness remains the most widely-used CMS on the internet—and for good reason. It's editorial interface is unparalleled in its ease-of-use and familiarity and its community is large and supportive. But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating. Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
+WordPress, despite its age and (some might say) clunkiness, remains the most widely-used CMS on the internet for good reason. It's editorial interface is unparalleled in its ease-of-use and familiarity and its community is large and supportive. But let's face it, one of the clunkiest parts of WordPress are its frontend—many modern technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating. Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
 
 > Aren't you sacrificing one of the best parts of WordPress—its enormous library of plugins—by using an app like Irving?
 
