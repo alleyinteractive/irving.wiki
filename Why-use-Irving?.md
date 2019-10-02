@@ -10,7 +10,7 @@
 ## Easy to extend
 * Irving has a comparatively simple development experience. If you know Express, Webpack, and React you should be able to understand the structure of Irving without too much effort.
 * Adding your own components is a snap—just create your component and add it to Irving's [Component Mapping](Component-Mapping).
-* A library of standardized components meant to mimic atomic design. Easily reuse across projects, and the components library in Irving will continue to grow.
+* We're working on a library of standardized components following atomic design principals. This allows for quicker development, and opinionated approaches to building projects, streamlining development further. Use Irving Components you like out of the box, or opt to build your own.
 
 ## WordPress Integration
 Irving is designed to work with any backend that can provide data in a JSON format, but our WordPress integration is currently the most robust and well-tested. We have a library of helpful WordPress components that easily hook into Irving's React equivalents, allowing you to focus on building out the WordPress functionality you need and let Irving worry about efficient rendering. Some of what we've built already:
