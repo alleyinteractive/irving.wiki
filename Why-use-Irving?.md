@@ -9,7 +9,7 @@
 
 ## Easy to extend
 * Irving has a comparatively simple development experience. If you know Express, Webpack, and React you should be able to understand the structure of Irving without too much effort.
-* Adding your own components is a snap—just create your component and add it to Irving's internal mapping of API names to React Components.
+* Adding your own components is a snap—just create your component and add it to Irving's [Component Mapping](Component-Mapping).
 * A library of standardized components meant to mimic atomic design. Easily reuse across projects, and the components library in Irving will continue to grow.
 
 ## WordPress Integration
