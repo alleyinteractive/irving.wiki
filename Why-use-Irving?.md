@@ -45,7 +45,7 @@ That said, we're keeping a close eye on GraphQL (especially on the WordPress sid
 
 > Why use WordPress with a node app that could easily interface with a more modern backend?
 
-WordPress remains the most widely-used CMS on the internet for good reason: the editorial interface is unparalleled in its ease of use and familiarity, and the community is large and supportive. However, the WordPress theming system lacks some capabilities where Irving can shine, namely: Performance, Isomorphic Rendering, and Functionality.
+WordPress remains the most widely-used CMS on the internet for good reason: the editorial interface is unparalleled in its ease of use and familiarity, and the community is large and supportive. However, the WordPress theming system lacks some capabilities where Irving can shine, namely: performance, isomorphic rendering, and  complex/persistent web interactives.
 
 Let's face it: one of the clunkiest parts of WordPress is its frontend. Many modern web technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating.
 
