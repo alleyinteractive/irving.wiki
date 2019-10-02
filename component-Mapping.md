@@ -1,0 +1,1 @@
+Information about how component mapping works.
