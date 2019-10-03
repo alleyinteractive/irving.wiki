@@ -1,3 +1,8 @@
+## Before you get started
+
+Ideally, the API component is complete before the React component in Irving is built. That is, you should be able to hit the relevant endpoint and see the API component. 
+
+Building React component in Irving prior to the API component means you will not be able to see the React component in the DOM because the React component cannot be mapped without an API component.
 
 ## Study the API component in an endpoint.
 * Does the component exist in the expected endpoint?
