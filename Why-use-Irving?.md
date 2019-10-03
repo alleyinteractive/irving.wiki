@@ -33,7 +33,7 @@ Because we want server side rendering. [Docs](Isomorphic-Rendering)
 
 > Why not Next.js or Gatsby?
 
-Next.js and Gatsby are well-built, well-supported, and easy-to-use tools, but can offer too many options and require too high a learning curve for someone who a) wants to integrate with their existing CMS and b) is more familiar working with said CMS and its associated technology stack. In addition, Gatsby in particular does not scale well in its current iteration.
+Next.js and Gatsby are well-built, well-supported, and easy-to-use tools, but can offer too many options and require too high a learning curve for someone who a) wants to integrate with their existing CMS and b) is more familiar working with said CMS and its associated technology stack.
 
 > Why aren't you using GraphQL?
 
@@ -49,7 +49,7 @@ WordPress remains the most widely-used CMS on the internet for good reason: the 
 
 Let's face it: one of the clunkiest parts of WordPress is its frontend. Many modern web technologies we use today for efficiently structuring and rendering markup are not easily available to us through PHP templating.
 
-Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny coat of paint.
+Irving allows us to swap out that clunkiness for the speed and usability of React with relative ease. Irving is, for all intents and purposes, the same WordPress you know and love, just with a shiny new coat of paint.
 
 > Aren't you sacrificing one of the best parts of WordPress—its enormous library of plugins—by using an app like Irving?
 
