@@ -14,6 +14,7 @@ Documentation
 	1. [Using WordPress](Using-WordPress)
 1. [Irving APIs](Irving-APIs)
 	1. [Components API](Components-API)
+		1. [Creating and understanding your first component](Creating-and-understanding-your-first-component)
 		1. [Component Mapping](component-mapping)
 		1. [Default Core Components](core-components)
 	1. [Data API](Data-API)
