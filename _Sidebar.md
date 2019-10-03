@@ -4,10 +4,12 @@ Documentation
 1. [Introduction](what-is-irving)
 	1. [Why Irving?](Why-use-Irving%3F)
 1. [Quick Start](Quick-Start)
-1. Tutorials
-	1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
-	1. [Deploying a New Project](Deploying-a-New-Project)
-	1. [Creating a Component](Creating-a-Component)
+1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
+1. [Deploying a New Project](Deploying-a-New-Project)
+	1. [With Heroku](Deploying-on-Heroku)
+	1. AWS (coming soon)
+	1. Docker (coming soon)
+1. Tutorials	
 	1. [Using WordPress](Using-WordPress)
 1. [Irving APIs](Irving-APIs)
 	1. [Components API](Components-API)
