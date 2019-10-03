@@ -5,7 +5,8 @@ Documentation
 	1. [Why Irving?](Why-use-Irving%3F)
 1. [Quick Start](Quick-Start)
 1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
-1. [Deploying a New Project](Deploying-a-New-Project)
+1. Deployment
+	1. [Understanding a Production Deploy](Deploying-a-New-Project)
 	1. [With Heroku](Deploying-on-Heroku)
 	1. AWS (coming soon)
 	1. Docker (coming soon)
