@@ -29,7 +29,7 @@ As an isomorphically-rendered app, Irving is not only SEO friendly but highly pe
 ## Frequently Asked Questions
 > Why use node and express instead of a React SPA rendered in WordPress (or your CMS of choice)?
 
-Because we want server side rendering. [Docs](Isomorphic-Rendering)
+Because we want [server side rendering](Isomorphic-Rendering)
 
 > Why not Next.js or Gatsby?
 
