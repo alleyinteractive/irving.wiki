@@ -16,4 +16,6 @@ CACHE_EXPIRE=600
 Irving's Redis cache can be busted in several ways:
 - Hit the `/bust-entire-cache` endpoint to clear all of Redis
 - Hit the `/bust-endpoint-cache` endpoint with a particular path as a query param to bust the cache for a particular page/request.
+
+Coming soon,
 - Send a `PURGE` request to a specific path to clear the cache for that path.
