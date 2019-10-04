@@ -37,7 +37,7 @@ _Tip: Nesting component directories can help keep things tidy. The menuItem dire
 
 Name that file `index.js.` This is where your React component will live. 
 
-You may also need a file for the component's styles. If you are using Styled Components, create a `styled.js` file. If you are using CSS Modules, create a `byline.css` file. Either file should be in the same directory as `index.js`.
+You may also need a file for the component's styles. If you are using Styled Components, create a `styled.js` file. If you are using CSS Modules, create a `byline.css` file. Either file should be in the same directory as `index.js`. Learn more about styling components [here](https://github.com/alleyinteractive/irving/wiki/Styling-Components).
 
 ## Create the import section of `index.js`. 
 
@@ -185,7 +185,7 @@ All of the components listed below except for Byline are prebuilt into Irving. T
     import Footer from 'components/footer';
     import Disqus from 'components/disqus';
 
-##Map your React component to the component in the endpoint. 
+## Map your React component to the component in the endpoint. 
 
 Below the import statements is a [componentMap](https://github.com/alleyinteractive/irving/blob/34b66e6fdd49741b8e4ea862150dcfad0419f0ae/config/componentMap.js#L17) object that defines which React component to render for each received API component. The keys in this object are the names of the components in the endpoint. 
 
