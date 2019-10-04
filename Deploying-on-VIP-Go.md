@@ -1,4 +1,4 @@
-VIP Go's enterprise WordPress solutions serve some of the largest sites on the internet. VIP Go has tenative support for Node applications. This documentation will walk you through setting up an Irving application for use on their platform. This can be summazied as,
+VIP Go's enterprise WordPress solutions serve some of the largest sites on the internet. VIP Go has tenative support for Node applications. This documentation will walk you through setting up an Irving application for use on their platform. This can be summarized as,
 
 * [Setup the code base](Deploying-on-VIP-Go#project-setup)
 * Setup the build using [Travis CI](Deploying-on-VIP-Go#using-travis) or Circle CI (coming soon).
@@ -47,7 +47,7 @@ _These will conditionally run the webpack build for VIP._
 ### Update .travis.yml build file
 To trigger the build process, we create a .travis.yml file. This follows VIP's conventions with some tweaks for Irving.
 
-*Note: This is an example file only, your milage may vary.*
+*Note: This is an example file only, your mileage may vary.*
 ```
 language: node_js
 node_js:
@@ -76,20 +76,16 @@ before_script:
 
 script:
   - |
-      if [ "$TRAVIS_BRANCH" == "staging" ]; then
-        export API_ROOT_URL=https://content-preprod.domain.com/wp-json/irving/v1
-        export ROOT_URL=https://staging.domain.com
-      elif [ "$TRAVIS_BRANCH" == "develop" ]; then
+      if [ "$TRAVIS_BRANCH" == "develop" ]; then
         export API_ROOT_URL=https://content-develop.domain.com/wp-json/irving/v1
         export ROOT_URL=https://develop.domain.com
-      elif [ "$TRAVIS_BRANCH" == "preview" ]; then
-        export API_ROOT_URL=https://content-preview.domain.com/wp-json/irving/v1
-        export ROOT_URL=https://preview.domain.com
+      elif [ "$TRAVIS_BRANCH" == "preprod" ]; then
+        export API_ROOT_URL=https://content-preprod.domain.com/wp-json/irving/v1
+        export ROOT_URL=https://preprod.domain.com
       elif [ "$TRAVIS_BRANCH" == "master" ]; then
         export API_ROOT_URL=https://content.domain.com/wp-json/irving/v1
         export ROOT_URL=https://domain.com
       fi
-  - echo "Exported API_ROOT_URL $API_ROOT_URL, ROOT_URL $ROOT_URL for branch $TRAVIS_BRANCH"
   - npm install
   - npm run build
 
