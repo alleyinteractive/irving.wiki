@@ -19,3 +19,4 @@ Irving's Redis cache can be busted in several ways:
 
 Coming soon,
 - Send a `PURGE` request to a specific path to clear the cache for that path.
+- Ability to supply the Cache-Control headers from the endpoint.
