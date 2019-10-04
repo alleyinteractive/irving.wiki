@@ -2,7 +2,7 @@ VIP Go's enterprise WordPress solutions serve some of the largest sites on the i
 
 * [Setup the code base](Deploying-on-VIP-Go#project-setup)
 * Setup the build using [Travis CI](Deploying-on-VIP-Go#using-travis) or Circle CI (coming soon).
-* Coordinate setup with VIP
+* [Coordinate setup with VIP](Deploying-on-VIP-Go#coordinating-with-vip)
 
 # Project Setup
 Automattic engineers will setup two repos for you, a [WordPress repo](https://wpvip.com/documentation/vip-go/understanding-your-vip-go-codebase/), and an Irving repo. You can fork/push this repo to the Irving equivalent that they provide.
