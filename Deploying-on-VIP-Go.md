@@ -1,4 +1,8 @@
-VIP Go's enterprise WordPress solutions serve some of the largest sites on the internet.
+VIP Go's enterprise WordPress solutions serve some of the largest sites on the internet. VIP Go has tenative support for Node applications. This documentation will walk you through setting up an Irving application for use on their platform. This can be summazied as,
+
+* [Setup the code base](Project Setup)
+* Setup the build using Travis CI or Circle CI
+* Coordinate setup with VIP
 
 # Project Setup
 Automattic engineers will setup two repos for you, a [WordPress repo](https://wpvip.com/documentation/vip-go/understanding-your-vip-go-codebase/), and an Irving repo. You can fork/push this repo to the Irving equivalent that they provide.
