@@ -1,8 +1,7 @@
 Documentation
 =================
 
-1. [Introduction](what-is-irving)
-	1. [Why Irving?](Why-use-Irving%3F)
+1. [Why Irving?](Why-use-Irving%3F)
 1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
 1. Deployment
 	1. [Understanding a Production Deploy](Deploying-a-New-Project)
