@@ -42,3 +42,31 @@ const MyComponent = (props) => {
 
 export default withData('myComponent')(MyComponent));
 ```
+In addition, the `withData` HoC will supply your component with a `refresh` prop. This prop is a function that, if called, will trigger another fetch for your endpoint data. This is useful if you need to refresh your data periodically or when a user triggers a particular action. Example:
+```javascript
+const MyComponent = (props) => {
+  const { data, refresh } = props;
+  const [items, setItems] = useState([]);
+
+  useEffect(() => {
+    setItems(data);
+  }, [data]);
+
+  return (
+    <div>
+      <button onClick={() => refresh()}>Click me!</button>
+      {items.map((item) => (
+        <Item data={item} />
+      ))}
+    </div>
+  );
+};
+
+export default withData('myComponent')(MyComponent));
+```
+
+## Other options
+The `withData` HoC offers several other options for more advanced configuration.
+- **`loading`**: React component for displaying a loading state while your data is being fetched.
+- **`error`**: React component for displaying an error state if there was a problem fetching your data.
+- **`refreshOnMount`**: New data will always be fetched if the component data is empty in global state. However, if a user has already visited the page containing this component (or the data is cached in some other way) the data will intentionally _not_ be reloaded when the user navigates back. Setting this option to `true` will force the data to reload when the user revisits.
