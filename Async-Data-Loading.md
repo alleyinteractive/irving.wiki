@@ -1,0 +1,1 @@
+Asynchronous data loading is a feature that ships with Irving core. This works with the data API to populate the state of a component after the component API has already loaded and rendered the route.
