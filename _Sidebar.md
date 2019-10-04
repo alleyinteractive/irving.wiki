@@ -32,7 +32,6 @@ Documentation
 	1. [Forms](Forms)
 	1. [HTTPS](HTTPS)
 	1. [Integrating JS libraries](3rd-party-integrations)
-	1. [Internationalization (coming soon)](internationalization)
 	1. [Performance and Scaling](Performance-and-Scaling)
 	1. [Proxying](Proxying-Requests)
 	1. [SEO](Search-Engine-Optimization-Considerations)
