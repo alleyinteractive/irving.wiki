@@ -103,6 +103,7 @@ notifications:
 ```
 
 ### Ensure bin/after-script.sh exists
+This script runs after Travis has passed. It will commit your built assets to a `branch-built` equivalent. You will need to ask VIP to update the built branch from `master` to `master-built` (and similar for other branches).
 
 ```
 #!/bin/bash
@@ -133,3 +134,8 @@ bash <(curl -s "https://raw.githubusercontent.com/Automattic/vip-go-build/master
 
 ## Using Circle CI
 Coming soon.
+
+# Coordinating with VIP
+After you've done the above, you can open a ticket with VIP to finish the setup process. This will require them to 
+* Ensure Travis or Circle is setup and running on the repo.
+* Your application is deploying from the `-built` branch.
