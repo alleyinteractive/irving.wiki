@@ -52,3 +52,7 @@ const Form = (props) => {
        </form>
     );
 }
+
+withFormHandler({
+    testText: '',
+})(Form);
