@@ -5,11 +5,17 @@ In order to support development and production, there are a number of Irving pac
 
 In practice, Irving takes a JSON string of components and hydrates React components. The frontend application makes a request to the API passing along the route details, which keeps the business logic in the backend/CMS layer. This allows for lightweight rendering and output, but without sacrificing any SPA functionality or power behind React.
 
+# The basics
+At its core, Irving is an app built in Express and React to help you render your CMS content in a more modern, performant way that users have come to expect. In addition, Irving is a collection of components, utilities, and patterns that will help you make your new tech stack flexible, reusable, and maintainable.
+
+# What's in the box?
+- Check out the [Irving Core](https://github.com/alleyinteractive/irving/wiki/Irving-Core) section to learn more about what comes with the core Irving app.
+- Check out the [Irving Features](https://github.com/alleyinteractive/irving/wiki/Features) section to see more about peripheral features and helpers in Irving.
+
+
 # Begin Exploring Irving
 1. [Introduction](what-is-irving)
 1. [Why Irving?](Why-use-Irving%3F)
-1. [Quick Start](Quick-Start)
-1. [Tutorials](Tutorials)
 1. [Irving APIs](Irving-APIs)
 1. [Irving Core](Irving-Core)
 1. [Irving Features](Features)
