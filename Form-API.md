@@ -1,1 +1,1 @@
-The From API allows for easy form submissions.
+The Form API allows for easy form submissions.
