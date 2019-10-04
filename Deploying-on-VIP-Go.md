@@ -22,15 +22,17 @@ WordPress supports an [automated build and deploy process](https://wpvip.com/doc
 ### package.json
 You'll want to modify your NPM scripts to conditionally run for VIP. You'll want to make the following changes to package.json
 
-*Remove `preinstall`, `postinstall`, and `build` scripts.*
+*Remove the default `preinstall`, `postinstall`, and `build` scripts.*
 ```
+"scripts": {
     "build": "webpack --config config/webpack.config.js --mode production",
     "preinstall": "npx check-node-version --package",
     "postinstall": "npm run build",
 },
 ```
 
-The following additions will conditionally run the webpack build for VIP.
+*Add the following scripts*
+_These will conditionally run the webpack build for VIP._
 ```
 "scripts": {
     "//": "Escape build script when in VIP Go context (built during CI)",
