@@ -5,11 +5,11 @@ In order to support development and production, there are a number of Irving pac
 
 In practice, Irving takes a JSON string of components and hydrates React components. The frontend application makes a request to the API passing along the route details, which keeps the business logic in the backend/CMS layer. This allows for lightweight rendering and output, but without sacrificing any SPA functionality or power behind React.
 
-# What else?
-In addition, Irving is a collection of components, utilities, and patterns that will help you make your new tech stack flexible, reusable, and maintainable.
+# WordPress Support
+As one of the largest and most robust CMS solutions available, we've developed a collection of components, libraries, utilities, and development patterns that make using WordPress and Irving a no-brainer.
 
-* WP Irving
-* WP Components
+* [WP Irving](https://github.com/alleyinteractive/wp-irving) - Install this WordPress plugin to use WordPress as your API provider.
+* [WP Components](https://github.com/alleyinteractive/wp-components) - A robust collection of opinionated components to make developing your site quick and easy.
 
 # What's in the box?
 - Check out the [Irving Core](https://github.com/alleyinteractive/irving/wiki/Irving-Core) section to learn more about what comes with the core Irving app.
