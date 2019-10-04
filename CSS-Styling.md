@@ -1,2 +1,0 @@
-# PostCSS
-# Styled Components
