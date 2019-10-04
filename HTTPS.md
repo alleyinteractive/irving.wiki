@@ -5,3 +5,6 @@ If you would like HTTPS for local development set the following environment vari
 * `PROXY_URL`
 * `HTTPS_KEY_PATH`
 * `HTTPS_CERT_PATH`
+
+
+`NODE_TLS_REJECT_UNAUTHORIZED`
