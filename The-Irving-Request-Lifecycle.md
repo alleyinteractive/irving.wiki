@@ -1,6 +1,7 @@
 The purpose of this doc is to detail the lifecycle of a request within Irving. User requests will be processed differently depending on whether the user is coming from an external or internal URL. We'll use a site called `example.com` as an example.
 
 # Request Flow
+![](https://lh4.googleusercontent.com/2yvYmcf2XKCcyR2Vpczk7ICcdbX8kT7iHLR6Tw0Lu-AvB2BQ_JibCABSC2NRf5F-1guUFKwK7boYcICRZKJb=w1920-h946-rw)
 [Diagram](https://drive.google.com/open?id=1nRoICa0niPGIsP-YmyeCB_GhnHF3d3YM)
 
 ## Request 1 (external URL, rendered server-side)
