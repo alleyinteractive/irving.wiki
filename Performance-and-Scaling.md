@@ -13,5 +13,5 @@ Scaling with Irving is similar to horizontal scaling for any Node application. W
 
 * A typical high traffic Irving application has ram requirements of less than 512mb.
 * Typically you should run multiple node processes distributed behind a caching proxy (ex. Varnish).
-	** Smaller environments could consider [PM2](http://pm2.keymetrics.io/) for running multiple node processes.
+	- Smaller environments could consider [PM2](http://pm2.keymetrics.io/) for running multiple node processes.
 * Ensure that every node process shares a single caching instance (see [caching](Caching)).
