@@ -7,6 +7,7 @@ This is the primary helper you'll need to manage any form within Irving. This co
   - Management of the form data in global `redux` state.
   - Management of current form state (submitting, submitted, failed, validation) within global `redux` state.
   - Providing both of the above fields to your form component.
+
 In order to use this component, you'll have to provide it with several pieces of information:
 - Default form state. This is an object that should contain a default value for each field in your form.
 - A name for your form. This can be any arbitrary string and will be used to:
