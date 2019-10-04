@@ -43,7 +43,7 @@ You may also need a file for the component's styles. If you are using Styled Com
 
 This example assumes that the React component is stateless and that the component has no children.  
 	
-At the very least, we’ll need to import React and PropTypes. [Prop Types](https://www.npmjs.com/package/prop-types) is an npm package that documents that intended types of properties passed to components. It will check props passed to your components against those definitions and give you a console warning if the two don’t match.
+At the very least, we’ll need to import React and PropTypes. [Prop Types](https://www.npmjs.com/package/prop-types) is an npm package that documents the intended types of properties passed to components. It will check props passed to your components against those definitions and give you a console warning if the two don’t match.
 
 This component also uses one of Irving’s built-in helper components, Link. 
 
