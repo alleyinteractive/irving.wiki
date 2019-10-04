@@ -29,4 +29,26 @@ This is a catch-all component used for any input field in your form. This compon
 
 The required props for this component are:
 - **`name`**: `name` attribute of the form input. This should correspond to one of the fields in the default form state you provided to `withFormHandler`.
-- **`propsCreator`**: function for creating the appropriate props for your input type. The `withFormHandler` component will supply your form with an `inputTypes` prop, which is an object containing all of the prop creator functions for each input type. This is functionality provided by `react-use-form-state`, the options for which can be found [here](https://github.com/wsmd/react-use-form-state#input-types)
+- **`propsCreator`**: function for creating the appropriate props for your input type. The `withFormHandler` component will supply your form with an `inputTypes` prop, which is an object containing all of the prop creator functions for each input type. This is functionality provided by `react-use-form-state`, the options for which can be found [here](https://github.com/wsmd/react-use-form-state#input-types).
+
+Example:
+```
+const Form = (props) => {
+    const {
+        inputTypes: {
+            text,
+        },
+    } = props;
+
+    return (
+        <form>
+            <FormInput
+                name="testText"
+                placeholder="Put your input here!"
+                propsCreator={text}
+            >
+                This is a sample text input component
+            </FormInput>
+       </form>
+    );
+}
