@@ -15,9 +15,115 @@ VIP has an [NPM package](https://www.npmjs.com/package/@automattic/vip-go) that 
 
 
 # Integrating a Build Process
-https://wpvip.com/documentation/automated-build-and-deploy-on-vip-go/
+WordPress supports an [automated build and deploy process](https://wpvip.com/documentation/automated-build-and-deploy-on-vip-go/) using Circle or Travis CI. For Irving applications, we follow a similar pattern, with some tweaks.
 
-## Setting Environment Variables
+## Using Travis
 
-### With Travis CI
+### package.json
+You'll want to modify your NPM scripts to conditionally run for VIP. You'll want to make the following changes to package.json
 
+*Remove `preinstall`, `postinstall`, and `build` scripts.*
+```
+    "build": "webpack --config config/webpack.config.js --mode production",
+    "preinstall": "npx check-node-version --package",
+    "postinstall": "npm run build",
+},
+```
+
+The following additions will conditionally run the webpack build for VIP.
+```
+"scripts": {
+    "//": "Escape build script when in VIP Go context (built during CI)",
+    "build": "if [ -z $VIP_GO_APP_ID ]; then npm run webpack; else exit 0; fi",
+    "webpack": "webpack --config config/webpack.config.js --mode production",
+},
+
+### .travis.yml
+To trigger the build process, we create a .travis.yml file. This follows VIP's conventions with some tweaks for Irving.
+
+*Note: This is an example file only, your milage may vary.*
+```
+language: node_js
+node_js:
+  - 10
+
+# This "ignore" directive prevents Travis from processing branches with
+# a -built suffix, thus avoiding endless loops.
+if: branch =~ ^.*(?<!-built)$
+
+branches:
+  only:
+    - /^travis-.*$/
+    - master
+    - develop
+    - preprod
+
+cache:
+  directories:
+    - node_modules
+
+# Ensure npm major version matches from package.json
+before_script:
+  - export TRAVIS_REPO_OWNER=${TRAVIS_REPO_SLUG%/*}
+  - npm i -g npm@$(jq -r '.engines.npm' package.json | egrep -oe "[0-9]+" | head -n1)
+  - npm --version
+
+script:
+  - |
+      if [ "$TRAVIS_BRANCH" == "staging" ]; then
+        export API_ROOT_URL=https://content-preprod.domain.com/wp-json/irving/v1
+        export ROOT_URL=https://staging.domain.com
+      elif [ "$TRAVIS_BRANCH" == "develop" ]; then
+        export API_ROOT_URL=https://content-develop.domain.com/wp-json/irving/v1
+        export ROOT_URL=https://develop.domain.com
+      elif [ "$TRAVIS_BRANCH" == "preview" ]; then
+        export API_ROOT_URL=https://content-preview.domain.com/wp-json/irving/v1
+        export ROOT_URL=https://preview.domain.com
+      elif [ "$TRAVIS_BRANCH" == "master" ]; then
+        export API_ROOT_URL=https://content.domain.com/wp-json/irving/v1
+        export ROOT_URL=https://domain.com
+      fi
+  - echo "Exported API_ROOT_URL $API_ROOT_URL, ROOT_URL $ROOT_URL for branch $TRAVIS_BRANCH"
+  - npm install
+  - npm run build
+
+# Run the build.
+# This will only happen on merges, not on PRs.
+after_script:
+  - bash -e bin/after-script.sh
+
+notifications:
+  email: false
+```
+
+### Ensure bin/after-script.sh exists
+
+```
+#!/bin/bash
+
+set -e
+
+# Bail early if this is a pull request.
+if [[ $TRAVIS_PULL_REQUEST != "false" ]]; then
+	exit 0
+fi
+
+# Only run deploys on VIP environments.
+if [[ $TRAVIS_REPO_OWNER != "wpcomvip" ]]; then
+	exit 0
+fi
+
+# Bail early if the script steps did not execute successfully (if any of the build steps failed).
+if [[ $TRAVIS_TEST_RESULT != "0" ]]; then
+	exit 1
+fi
+
+echo "Deploying the built branch ..."
+
+# Perform the deploy.
+bash <(curl -s "https://raw.githubusercontent.com/Automattic/vip-go-build/master/deploy-travis-prepare.sh") &&
+bash <(curl -s "https://raw.githubusercontent.com/Automattic/vip-go-build/master/deploy.sh")
+```
+
+## Using Circle CI
+Coming soon.
