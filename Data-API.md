@@ -19,3 +19,4 @@ withData('https://jsonplaceholder.typicode.com/todos/1')(MyComponent)
 ```
 
 # Loading the data
+More about ingesting and using data loaded via the endpoint you provide to the `withData` can be found in the section on [Async Data Loading](https://github.com/alleyinteractive/irving/wiki/Async-Data-Loading)
