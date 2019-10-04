@@ -16,8 +16,13 @@ In addition, Irving is a collection of components, utilities, and patterns that 
 - Check out the [Irving Features](https://github.com/alleyinteractive/irving/wiki/Features) section to see more about peripheral features and helpers in Irving.
 
 # Begin Exploring Irving
-1. [Introduction](what-is-irving)
 1. [Why Irving?](Why-use-Irving%3F)
+Irving core ships with a few APIs.
+
+1. Irving APIs
+	1. [Components API](Components-API) -This is the primary API used to render Irving components.
+	1. [Data API](Data-API) - API used for the [async data loader](Async-Data-Loading).
+	1. [Form API](Form-API) - This API is used for [form handling](Forms).
 1. [Irving Core](Irving-Core)
 1. [Irving Features](Features)
 1. [Irving Libraries](core-libraries)
