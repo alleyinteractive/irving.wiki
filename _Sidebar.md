@@ -14,7 +14,7 @@ Documentation
 	1. [Default Core Components](core-components)
 1. [Data API](Data-API)
 1. [Form API](Form-API)
-1. [Irving Core](Irving-Core)
+1. Irving Core
 	1. [Debugging Tips](debugging-tips)
 	1. [Environment Variables](Environment-Variables)
 	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
