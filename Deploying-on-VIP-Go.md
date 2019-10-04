@@ -1,7 +1,7 @@
 VIP Go's enterprise WordPress solutions serve some of the largest sites on the internet. VIP Go has tenative support for Node applications. This documentation will walk you through setting up an Irving application for use on their platform. This can be summazied as,
 
 * [Setup the code base](Deploying-on-VIP-Go#project-setup)
-* Setup the build using [Travis CI]() or Circle CI
+* Setup the build using [Travis CI](Deploying-on-VIP-Go#using-travis) or Circle CI (coming soon).
 * Coordinate setup with VIP
 
 # Project Setup
@@ -22,7 +22,7 @@ WordPress supports an [automated build and deploy process](https://wpvip.com/doc
 
 ## Using Travis
 
-### package.json
+### Update `package.json` to trigger build scripts
 You'll want to modify your NPM scripts to conditionally run for VIP. You'll want to make the following changes to package.json
 
 *Remove the default `preinstall`, `postinstall`, and `build` scripts.*
@@ -42,8 +42,9 @@ _These will conditionally run the webpack build for VIP._
     "build": "if [ -z $VIP_GO_APP_ID ]; then npm run webpack; else exit 0; fi",
     "webpack": "webpack --config config/webpack.config.js --mode production",
 },
+```
 
-### .travis.yml
+### Update .travis.yml build file
 To trigger the build process, we create a .travis.yml file. This follows VIP's conventions with some tweaks for Irving.
 
 *Note: This is an example file only, your milage may vary.*
