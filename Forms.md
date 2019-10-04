@@ -32,7 +32,7 @@ The required props for this component are:
 - **`propsCreator`**: function for creating the appropriate props for your input type. The `withFormHandler` component will supply your form with an `inputTypes` prop, which is an object containing all of the prop creator functions for each input type. This is functionality provided by `react-use-form-state`, the options for which can be found [here](https://github.com/wsmd/react-use-form-state#input-types).
 
 Example:
-```
+```javascript
 const Form = (props) => {
     const {
         inputTypes: {
