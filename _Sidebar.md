@@ -18,7 +18,7 @@ Documentation
 	1. [Debugging Tips](debugging-tips)
 	1. [Environment Variables](Environment-Variables)
 	1. [Irving Request Lifecycle](The-Irving-Request-Lifecycle)
-	1. [Irving Structure](Understanding-Irving's-Code-Structure)
+	1. [Irving's Structure and Dependencies](Understanding-Irving's-Code-Structure)
 	1. [NPM Scripts](NPM-Scripts)
 	1. [Server/Express](Irving's-Server)
 	1. [Server Side/Isomorphic Rendering](Isomorphic-Rendering)
