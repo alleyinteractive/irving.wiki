@@ -17,6 +17,7 @@ Keep a browser tab with your endpoint open as you create your component in Irvin
 
 In this example, we're going to build a Byline component. Its API component has this shape
 
+```json
     {
       "name": "byline",
       "config": {
@@ -25,7 +26,7 @@ In this example, we're going to build a Byline component. Its API component has 
       },
       "children": [],
     },
-
+```
 
 ## In your Irving directory, create a new folder inside of the components directory and give it the same name as your API component. 
 
@@ -49,6 +50,7 @@ This component also uses one of Irving’s built-in helper components, Link.
 
 We’ll also need to import styles.  In this case, we’re using Styled Components, but you can use other styling systems, such as CSS modules. 
 
+```js
     import React from 'react';
     import PropTypes from 'prop-types';
     import Link from 'components/helpers/link';
@@ -56,6 +58,7 @@ We’ll also need to import styles.  In this case, we’re using Styled Componen
       BylineName,
       Wrapper,
     } from './styles';
+```
 
 ## Create the component with its props. 
 
@@ -63,6 +66,7 @@ The component is a stateless React component and it accepts the keys of the conf
 
 Look at your component in the endpoint and identify the config object.  The keys of the config object -- here they are link and name -- will be the props of your React component.  
 
+```json
     {
       "name": "byline",
       "config": {
@@ -71,9 +75,11 @@ Look at your component in the endpoint and identify the config object.  The keys
       },
       "children": [],
     },
+```
   
 Byline Example with Styled Components:
 
+```jsx
      const Byline = (props) => {
        const {
          name,
@@ -88,10 +94,11 @@ Byline Example with Styled Components:
          </Wrapper>
        );
     };
-
+```
     
 Byline Example with CSS modules:
 
+```jsx
     export const Byline = (props) => {
       const {
         link,
@@ -106,12 +113,13 @@ Byline Example with CSS modules:
         </div>
       );
     };
-
+```
 
 ## Create the propType object. 
 
 Look again at the config in your endpoint and identify the type of each prop.  Each key in the config object is a key in the propType object. Learn more about the options for setting prop types [here](https://www.npmjs.com/package/prop-types#usage). 
 
+```js
     Byline.propTypes = {
       /**
        * Name used in the byline.
@@ -124,13 +132,17 @@ Look again at the config in your endpoint and identify the type of each prop.  E
        */
       link: PropTypes.string.isRequired,
     };
+```
 
 ## Create the export statement.
 
-    export default Byline;	
+```js
+    export default Byline;
+```
 
 ## Entire Example of Byline Component.
 
+```jsx
     import React from 'react';
     import PropTypes from 'prop-types';
     import Link from 'components/helpers/link';
@@ -168,6 +180,7 @@ Look again at the config in your endpoint and identify the type of each prop.  E
     };
 
     export default Byline;
+```
 
 Great job! You're almost done! 😄 
 
@@ -179,11 +192,13 @@ Irving comes with a `componentMap.js` file that includes some prebuilt component
 
 All of the components listed below except for Byline are prebuilt into Irving. They are shown here for context.
 
+```js
     import AudioElement from 'components/audio';
     import Body from 'components/body';
     import Byline from 'components/byline';
     import Footer from 'components/footer';
     import Disqus from 'components/disqus';
+```
 
 ## Map your React component to the component in the endpoint. 
 
@@ -192,7 +207,7 @@ Below the import statements is a [componentMap](https://github.com/alleyinteract
 In our example, ‘byline’ is the name of our API component. So in our component Map, `byline` is the key. 
 The value is the name of our React component that we imported. In our example, that is `Byline`.
 
-
+```js
     /**
      * Defines which React component to render for each received API component.
      */
@@ -200,7 +215,7 @@ The value is the name of our React component that we imported. In our example, t
       'admin-bar': Placeholder,
       body: withLoader(Body, PlaceholderLoading),
       byline: Byline,
-
+```
 
 A React component can map to more than one API component. Each API component can map to only one React component. 
 
