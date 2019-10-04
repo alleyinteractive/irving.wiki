@@ -8,8 +8,6 @@ Documentation
 	1. [With Heroku](Deploying-on-Heroku)
 	1. AWS (coming soon)
 	1. Docker (coming soon)
-1. Tutorials	
-	1. [Using WordPress](Using-WordPress)
 1. [Irving APIs](Irving-APIs)
 	1. [Components API](Components-API)
 		1. [Creating and understanding your first component](Creating-and-understanding-your-first-component)
