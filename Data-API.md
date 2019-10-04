@@ -18,5 +18,8 @@ withData('/my-endpoint/other-things')(MyComponent);
 withData('https://jsonplaceholder.typicode.com/todos/1')(MyComponent)
 ```
 
+# API Response
+If you are writing functionality for handling requests from the `withData` component yourself you'll need to know what sort of response the `withData` HoC is expecting. The requirements are very simple: there must be a `data` field, and that field should be an array. That array can contain whatever you choose!
+
 # Loading the data
 More about ingesting and using data loaded via the endpoint you provide to the `withData` can be found in the section on [Async Data Loading](https://github.com/alleyinteractive/irving/wiki/Async-Data-Loading)
