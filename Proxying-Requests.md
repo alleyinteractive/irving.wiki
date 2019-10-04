@@ -1,4 +1,4 @@
-Irving come with the [HTTP Proxy Middleware NPM package](https://www.npmjs.com/package/http-proxy-middleware) already included. This middleware can be used in [server/index.js](https://github.com/thriveglobal/thrive-global-irving/blob/production/server/index.js) to proxy requests. This is especially helpful for situations where you need to serve content directly from your CMS or other source.
+Irving comes with the [HTTP Proxy Middleware NPM package](https://www.npmjs.com/package/http-proxy-middleware) already included. This middleware can be used in [server/index.js](https://github.com/thriveglobal/thrive-global-irving/blob/production/server/index.js) to proxy requests. This is especially helpful for situations where you need to serve content directly from your CMS or other source.
 
 # Example for RSS feeds 
 
