@@ -22,7 +22,6 @@ Documentation
 	1. [Server/Express](Irving's-Server)
 	1. [Server Side/Isomorphic Rendering](Isomorphic-Rendering)
 1. Irving Features
-	1. [Accessibility](Accessibility)
 	1. [Application Monitoring](Application-Monitoring)
 		1. [New Relic](Setting-up-New-Relic)
 	1. [Auth](authentication)
