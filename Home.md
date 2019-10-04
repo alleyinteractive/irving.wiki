@@ -16,12 +16,14 @@ As one of the largest and most robust CMS solutions available, we've developed a
 1. [Getting started with a new project](Setting-up-a-New-Project-Locally)
 1. [Deploying a production project](Deploying-a-New-Project)
 
-### Understanding The Details
+### Getting Technical
+1. [Request Lifecycle](The-Irving-Request-Lifecycle)
+1. [Code Structure](Understanding-Irving's-Code-Structure)
 1. Irving APIs
 	1. [Components API](Components-API) -This is the primary API used to render Irving components.
 	1. [Data API](Data-API) - API used for the [async data loader](Async-Data-Loading).
 	1. [Form API](Form-API) - This API is used for [form handling](Forms).
-1. [Irving Core](Irving-Core)
+1. [Isomorphic Rendering](Isomorphic-Rendering)
 
 ### Features
 1. [Irving Features](Features)
