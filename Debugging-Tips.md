@@ -13,3 +13,4 @@ As you can see, namespaces can increase in specificity through the use of colons
 - The dreaded **Something Has Gone Wrong** error
   - This can be one of the more confusing and difficult-to-diagnose errors in Irving. It indicates a fatal error has occurred on the server side of the app, so the first place you should look is in your terminal to see what debug messages or errors have been logged there.
   - If nothing jumps out at you, there's a high likelihood you encountered an error somewhere in your CMS or backend application. Check the relevant API endpoint for the failed request (should appear in your terminal) and check for errors.
+- 
