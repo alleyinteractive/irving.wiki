@@ -47,3 +47,17 @@ Environment variable values can be modified by creating a `.env` file in the roo
 * `npm run test:watch` - Rerun test suit when files change.
 
 
+# Dev Mode
+When Irving is run in dev mode a different set of Express.js middleware is loaded to help facilitate the expected development experience. The involved middleware are the same middleware that power webpack-dev-server.js.
+
+## [webpack-dev-middleware.js](https://github.com/webpack/webpack-dev-middleware)
+This middleware takes a Webpack.js instance with Irving's Webpack.js configuration as an argument. It will handle compiling assets for both server and browser bundles, as well as hosting the assets for the browser to request.
+
+## [webpack-hot-middleware.js](https://github.com/webpack-contrib/webpack-hot-middleware)
+This middleware creates a websocket connection to the browser and allows hot module replacement for React components and CSS modules.
+
+## [webpack-hot-server-middleware.js](https://github.com/60frames/webpack-hot-server-middleware)
+When a JS module changes the only traditional way to reload that change would be to restart the Node.js server. This is not a good experience, because whenever the server restarts the Express.js middleware that supports hosting assets and HMR for the client will be reset as well. This takes a considerable amount of time to execute as well as requiring a browser refresh. This middleware solves that problem by re-requiring the module that changed in Node.js. It does this by deleting the reference to the module in the module cache and then requiring it again.
+
+## nodemon.json
+In dev move the app is run within [Nodemon.js](https://github.com/remy/nodemon). There is a special Nodemon.js configuration that targets only files that are executed on the server. If one of those files change the entire server must restart, and that will be automatically handled for you.
