@@ -21,3 +21,12 @@ withFormHandler({
   message: '',
 }, 'contact-form')(MyComponent);
 ```
+
+If you choose not to supply the second parameter, `withFormHandler` will assume this is a form that needs to be managed on the front-end only and will handle form state within the HoC exclusively (not within `redux`).
+
+## `FormInput` component
+This is a catch-all component used for any input field in your form. This component has many options, the details of which can be found in the [form input docs](https://github.com/alleyinteractive/irving/blob/production/components/form/input.md)
+
+The required props for this component are:
+- **`name`**: `name` attribute of the form input. This should correspond to one of the fields in the default form state you provided to `withFormHandler`.
+- **`propsCreator`**: function for creating the appropriate props for your input type. The `withFormHandler` component will supply your form with an `inputTypes` prop, which is an object containing all of the prop creator functions for each input type. This is functionality provided by `react-use-form-state`, the options for which can be found [here](https://github.com/wsmd/react-use-form-state#input-types)
