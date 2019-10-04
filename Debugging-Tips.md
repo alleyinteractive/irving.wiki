@@ -7,8 +7,9 @@ In addition, these namespaces can be used to filter your debug logs. By default,
 
 `DEBUG=render:*,server:*,services:*,components,sagas:*`
 
-As you can see, namespaces can increase in specificity through the use of colons. More info on this can be found in the [package docs](https://www.npmjs.com/package/debug#usage)
+As you can see, namespaces can increase in specificity through the use of colons. More info on this can be found in the [package docs](https://www.npmjs.com/package/debug#usage).
 
 ## Common bugs
 * The dreaded "Something Has Gone Wrong" error
+
 This can be one of the more confusing and difficult-to-diagnose errors in Irving. It indicates a fatal error has occurred on the server side of the app, so the first place you should look is in your terminal to see what debug messages or errors have been logged there.
