@@ -3,7 +3,7 @@ Heroku makes deploying your Irving application easy.
 
 # Create a new application
 Once you've created an account and logged into Heroku, from the dropdown, "Create a new app" and give your new application a name.
-![](documentation/screenshots/heroku-deploy/heroku-add-vars.png)
+[[https://github.com/alleyinteractive/irving/blob/production/documentation/screenshots/heroku-deploy/heroku-connect-repo.png|alt=Create your application]]
 
 # Connect Repo
 From the "Deploy" tab, connect your repo using your favorite platform.
