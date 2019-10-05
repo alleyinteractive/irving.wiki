@@ -57,6 +57,7 @@ const Form = (props) => {
 withFormHandler({
     testText: '',
 })(Form);
+```
 
 ## `FormFieldset` component
 Component for creating a `<fieldset>` element within your form containing an optional `<h3>` tag for a heading.
