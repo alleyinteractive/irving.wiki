@@ -62,7 +62,7 @@ withFormHandler({
 ## `FormFieldset`
 Component for creating a `<fieldset>` element within your form containing an optional `<h3>` tag for a heading.
 
-## `Label` component
+## `Label`
 Component for rendering an input label. This component will automatically be rendered by the `FormInput` component and contain the value of `children` for that component. However, you may also use this component on its own if necessary.
 
 ## `FormState`
