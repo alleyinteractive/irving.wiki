@@ -24,7 +24,7 @@ withFormHandler({
 
 If you choose not to supply the second parameter, `withFormHandler` will assume this is a form that needs to be managed on the front-end only and will handle form state within the HoC exclusively (not within `redux`).
 
-## `FormInput` component
+## `FormInput`
 This is a catch-all component used for any input field in your form. This component has many options, the details of which can be found in the [form input docs](https://github.com/alleyinteractive/irving/blob/production/components/form/input.md)
 
 The required props for this component are:
@@ -59,11 +59,11 @@ withFormHandler({
 })(Form);
 ```
 
-## `FormFieldset` component
+## `FormFieldset`
 Component for creating a `<fieldset>` element within your form containing an optional `<h3>` tag for a heading.
 
 ## `Label` component
 Component for rendering an input label. This component will automatically be rendered by the `FormInput` component and contain the value of `children` for that component. However, you may also use this component on its own if necessary.
 
-## `FormState` component
+## `FormState`
 Helper component for managing and displaying messages depending on the current state of the form. The three possible states for this component (usually passed down through your form component from `withFormHandler`) are `submitting`, `submitted`, and `failed`. Each of these states will trigger the display of a different message, which can be configured using the `successText` and `errorText` props. In addition, this component will disable all form fields if one of the above states evaluates to `true`, preventing the user from interacting with the form once it has been submitted.
