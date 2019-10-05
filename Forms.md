@@ -57,3 +57,12 @@ const Form = (props) => {
 withFormHandler({
     testText: '',
 })(Form);
+
+## `FormFieldset` component
+Component for creating a `<fieldset>` element within your form containing an optional `<h3>` tag for a heading.
+
+## `Label` component
+Component for rendering an input label. This component will automatically be rendered by the `FormInput` component and contain the value of `children` for that component. However, you may also use this component on its own if necessary.
+
+## `FormState` component
+Helper component for managing and displaying messages depending on the current state of the form. The three possible states for this component (usually passed down through your form component from `withFormHandler`) are `submitting`, `submitted`, and `failed`. Each of these states will trigger the display of a different message, which can be configured using the `successText` and `errorText` props. In addition, this component will disable all form fields if one of the above states evaluates to `true`, preventing the user from interacting with the form once it has been submitted.
