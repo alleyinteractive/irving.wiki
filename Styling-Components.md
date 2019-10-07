@@ -10,6 +10,7 @@ CSS configs can be found in [/config/css/](https://github.com/alleyinteractive/i
 Dynamically generate critical path css by gathering all imported CSS modules used during a SSR request. Obtain the resulting CSS as a string to be rendered by your server application to avoid FOUC in the client.
 
 Includes utilities to avoid duplicated styles in the browser by filtering any style-loader handled CSS that has been pre-rendered as critical CSS.
+
 [Full docs](https://github.com/alleyinteractive/critical-style-loader)
 
 # Styled Components
