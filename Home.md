@@ -27,5 +27,4 @@ As one of the largest and most robust CMS solutions available, we've developed a
 1. [Isomorphic Rendering](Isomorphic-Rendering)
 
 ### WordPress Support
-* [WP Irving](https://github.com/alleyinteractive/wp-irving)
-* [WP Components](https://github.com/alleyinteractive/wp-components)
+We have a robust [WordPress integration](WordPress-Integration) for Irving.
