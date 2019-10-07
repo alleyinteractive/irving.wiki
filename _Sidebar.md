@@ -38,5 +38,5 @@ Documentation
 	1. Styleguide (coming soon)
 	1. [Styling Components](Styling-Components)
 1. [Irving Libraries](core-libraries)
-	1. [Persistent Audio Player](persistent-audio-player)
+	1. [Persistent Audio Player](Persistent-Audio-Player)
 1. [WordPress Integration](WordPress-Integration)
