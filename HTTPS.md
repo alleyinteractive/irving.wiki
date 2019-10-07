@@ -2,9 +2,7 @@ In production HTTPS will typically be handled by the load balancer of the hostin
 
 # Local Development
 If you would like HTTPS for local development set the following environment variables.
-* `PROXY_URL`
-* `HTTPS_KEY_PATH`
-* `HTTPS_CERT_PATH`
+* `HTTPS_KEY_PATH` - Path to your HTTPS key.
+* `HTTPS_CERT_PATH` - Path to your HTTPS cert.
 
-
-`NODE_TLS_REJECT_UNAUTHORIZED`
+For more details, see [Express' documentation](https://timonweb.com/posts/running-expressjs-server-over-https/).
