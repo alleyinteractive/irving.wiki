@@ -1,9 +1,10 @@
 # What is Irving Core?
-Irving Core is a [React](https://reactjs.org) based, [isomorphically rendered](Isomorphic-Rendering), headless CMS frontend application. Irving allows quick and easy development of headless/decoupled websites. to help you render your CMS content in a more modern, performant way that users have come to expect.
+Irving Core is a [React](https://reactjs.org) based, [isomorphically rendered](Isomorphic-Rendering), headless CMS frontend application. Irving allows quick and easy development of headless/decoupled websites.
 
 In order to support development and production, there are a number of Irving packages, design/development patterns, and libraries that work together to create a powerful ecosystem of development tools.
 
-In practice, Irving takes a JSON string of components and hydrates React components. The frontend application makes a request to the API passing along the route details, which keeps the business logic in the backend/CMS layer. This allows for lightweight rendering and output without sacrificing any SPA functionality or power behind React.
+### Elevator Pitch
+Irving takes a JSON string of components and hydrates React components. The frontend application makes a request to the API passing along the route details, which keeps the business logic in the backend/CMS layer. This allows for lightweight rendering and output without sacrificing any SPA functionality or power behind React.
 
 # WordPress Support
 As one of the largest and most robust CMS solutions available, we've developed a collection of components, libraries, utilities, and development patterns that make using WordPress and Irving a no-brainer.
