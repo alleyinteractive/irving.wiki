@@ -17,7 +17,7 @@ Scaling with Irving is similar to horizontal scaling for any Node application. W
 
 # Gotchas
 Just as with any React-based application, there's a few issues to consider,
-* NPM is a double edged sword. Using NPM packages will help speed development and offer grate functionality, but the size of the production bundle will increase as a result. As with other node applications like Irving, the bundle will need to download fully and can create a bottleneck (we recommend caching your bundle).
+* NPM is a double edged sword. Using NPM packages will help speed development and offer great functionality, but the size of the production bundle will increase as a result. As with other node applications like Irving, the bundle will need to download fully and can create a bottleneck (we recommend caching your bundle).
 	- [Optimizing your application bundle size with webpack
 ](https://hackernoon.com/optimising-your-application-bundle-size-with-webpack-e85b00bab579)
 	- [Two Quick Ways To Reduce React App’s Size In Production
