@@ -39,4 +39,4 @@ Documentation
 	1. [Styling Components](Styling-Components)
 1. [Irving Libraries](core-libraries)
 	1. [Persistent Audio Player](persistent-audio-player)
-1. [WordPress](WordPress-Integration).
+1. [WordPress Integration](WordPress-Integration)
