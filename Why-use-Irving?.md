@@ -24,16 +24,18 @@ Irving is designed to work with any backend that can provide data in a JSON form
 * Gutenberg Blocks
 
 ## Performance
-As an isomorphically-rendered app, Irving is not only SEO friendly but highly performant. Users will get a snappy, app-like experience navigating around a site built with Irving. In addition, Irving will allow you to create highly complex yet performant and engaging UI features, such as a persistent audio player.
+As an isomorphically-rendered app, Irving is not only [SEO](Search-Engine-Optimization-Considerations) friendly but highly performant. Users will get a snappy, app-like experience navigating around a site built with Irving. In addition, Irving will allow you to create highly complex yet performant and engaging UI features, such as a [persistent audio player](Persistent-Audio-Player).
 
 ## Frequently Asked Questions
 > Why use node and express instead of a React SPA rendered in WordPress (or your CMS of choice)?
 
-Because we want [server side rendering](Isomorphic-Rendering)
+Rendering a React application on top of the core WordPress templating system has limitations. By hosting a node application Irving has a lot more flexibility. One of the highlights being [isomorphic/server side rendering](Isomorphic-Rendering).
 
 > Why not Next.js or Gatsby?
 
 Next.js and Gatsby are well-built, well-supported, and easy-to-use tools, but can offer too many options and require too high a learning curve for someone who a) wants to integrate with their existing CMS and b) is more familiar working with said CMS and its associated technology stack.
+
+There are projects where Next.js or Gatsby are amazing solutions, however we found that Irving offers another approach and is more suitable to some projects.
 
 > Why aren't you using GraphQL?
 
@@ -58,7 +60,7 @@ Yes and no. Many plugins that require rendering of markup may be left behind wit
 
 > What are these WordPress components (`wp-components`) and why would I use them? I like the way I structure my WordPress templates just fine, thank you.
 
-WP Components are indeed an optional part of your Irving setup, but we think they will make your life a lot easier. There are several advantages you get from componentizing your WordPress theme:
+WP Components are an optional part of your Irving setup, but we think they will make your life a lot easier. There are several advantages you get from componentizing your WordPress theme:
 * **Higher reusability:** Any components you build now can be reused elsewhere on the site or in future sites you build.
 * **Higher encapsulation:** functionality you write for a component will be more isolated and therefore easier to find and modify without worrying you'll affect other areas of the site.
 * **Separation of concerns:** similar to the distinction between `react` and `react-dom`, `wp-components` is only concerned with data — it doesn't care about what you do with it. This means you have the option to render your components as JSON for use with Irving or feed a component's data to a PHP template.
