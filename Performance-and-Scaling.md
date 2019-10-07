@@ -1,4 +1,4 @@
-One of the primary features of Irving is it's ability to scale gracefully. In an ideal Irving project most (if not all) of the business logic is offloaded to the API layer. This keeps Irving performant and optimized for speed.
+One of the primary features of Irving is its ability to scale gracefully. In an ideal Irving project most (if not all) of the business logic is offloaded to the API layer. This keeps Irving performant and optimized for speed.
 
 Irving's pros and cons around performance and scaling are going to be true for any node application. Standard best-practices for deploying a node application apply.
 
