@@ -13,13 +13,18 @@ All responses follow this format,
 ```json
 {
   "defaults": [],
-  "page": []
+  "page": [],
+  "providers": [],
+  "redirectTo": "",
+  "redirectStatus": 0
 }
 ```
 
-*Defaults* is an array of components that informs Irving what components are "global" and should persist across all requests. This is good for setting up headers, footers, scripts, and other components that should exist on every page. Defaults can be passed at any point, but Irving will automatically add `context=site` to the initial request, which can be used as a flag to return the default components.
-
-*Page* is an array of components for a specific route. Irving looks for top-level conflicts between the `defaults` and `page` arrays and overrides the defaults with the page component.
+* `defaults`: An array of components that informs Irving what components are "global" and should persist across all requests. This is good for setting up headers, footers, scripts, and other components that should exist on every page. Defaults can be passed at any point, but Irving will automatically add `context=site` to the initial request, which can be used as a flag to return the default components.
+* `page`: An array of components for a specific route. Irving looks for top-level conflicts between the `defaults` and `page` arrays and overrides the defaults with the page component.
+* `providers`: An array of components that should be used as providers. See the [RootProvider](https://github.com/alleyinteractive/irving/tree/production/components/rootProviders) component for full documentation.
+* `redirectTo`: The url you want to redirect to.
+* `redirectStatus`: HTTP status code for your redirect.
 
 ## Component Shape
 The components API is a generic structure for describing what should be rendered on a page. Every component consists of three top-level keys, name, config, and children.
