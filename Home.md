@@ -26,10 +26,6 @@ As one of the largest and most robust CMS solutions available, we've developed a
 	1. [Form API](Form-API) - This API is used for [form handling](Forms).
 1. [Isomorphic Rendering](Isomorphic-Rendering)
 
-### Features
-1. [Irving Features](Features)
-1. [Irving Libraries](core-libraries)
-
 ### WordPress Support
-1. [WP Irving](wp-irving)
-1. [WP Components](wp-components)
+* [WP Irving](https://github.com/alleyinteractive/wp-irving)
+* [WP Components](https://github.com/alleyinteractive/wp-components)
