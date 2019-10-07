@@ -10,7 +10,7 @@
 ## Easy to extend
 * Irving has a comparatively simple development experience. If you know Express, Webpack, and React you should be able to understand the structure of Irving without too much effort.
 * Adding your own components is a snap—just create your component and add it to Irving's [Component Mapping](Component-Mapping).
-* With a [library of standardized components](https://github.com/alleyinteractive/irving/tree/production/components) following atomic design principals, you can write code quicker following our opinionated approaches. You can mix-and-match core components with your own,  or opt to have total control and ignore them entirely.
+* With a [library of standardized components](Core-Components) following atomic design principals, you can write code quicker following our opinionated approaches. You can mix-and-match core components with your own,  or opt to have total control and ignore them entirely.
 
 ## WordPress Integration
 Irving is designed to work with any backend that can provide data in a JSON format, but our [WordPress integration](WordPress-Integration) is currently the most robust and well-tested. We have a library of helpful [WordPress components](https://github.com/alleyinteractive/wp-components/) that easily hook into Irving's React equivalents, allowing you to focus on building out the WordPress functionality you need and let Irving worry about efficient rendering. Some of what we've built already:
