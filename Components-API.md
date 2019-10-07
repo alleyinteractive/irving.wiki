@@ -8,6 +8,8 @@ When a user hits an endpoint in Irving, the application fires a request to the C
 
 The components API is how your CMS describes what Irving should render for any given route. Irving will make a request to your API with a `?path` query param. The value of this query param is the path currently being loaded. Navigating to `/about-us/` will create a request of `/components?path=/about-us/`. The CMS should parse this request and return a JSON response.
 
+You can also use `context` to describe the context of the API load. In Core Irving `context=site` will be passed for the initial load to indicate that defaults should also be included in the payload.
+
 ## Response Shape
 All responses follow this format,
 ```json
@@ -26,25 +28,4 @@ All responses follow this format,
 * `redirectTo`: The url you want to redirect to.
 * `redirectStatus`: HTTP status code for your redirect.
 
-## Component Shape
-The components API is a generic structure for describing what should be rendered on a page. Every component consists of three top-level keys, name, config, and children.
-
-```php
-{
-	"name": "",
-	"config": {},
-	"children": [],
-}
-```
-
-*Name* is a slug that indicates what component this is. This is used by React to figure out which React component to render.
-*Config* is an JSON object of properties. These get passed into the React component as props.
-*Children* is an array of other components. These will be automatically parsed as components and be available as nodes under the prop key `children`.
-
-## API Context
-The `context` query parameter
-*Site* used as a flag to instruct the API that this is an initial site load and defaults should be returned.
-
-## Redirects
-
-## Providers
+[Keep Reading - Creating and understanding your first component](Creating-and-understanding-your-first-component)
