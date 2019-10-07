@@ -5,4 +5,4 @@ If you would like HTTPS for local development set the following environment vari
 * `HTTPS_KEY_PATH` - Path to your HTTPS key.
 * `HTTPS_CERT_PATH` - Path to your HTTPS cert.
 
-For more details, see [Express' documentation](https://timonweb.com/posts/running-expressjs-server-over-https/).
+For more details on generating a cert, see [Express' documentation](https://timonweb.com/posts/running-expressjs-server-over-https/).
