@@ -1,4 +1,4 @@
-One of the primary concerns of Irving is performance ability to scale gracefully. In an ideal Irving project most (if not all) of the business logic is offloaded to the API layer. This keeps Irving performant and optimized for speed.
+One of the primary features of Irving is it's ability to scale gracefully. In an ideal Irving project most (if not all) of the business logic is offloaded to the API layer. This keeps Irving performant and optimized for speed.
 
 Irving's pros and cons around performance and scaling are going to be true for any node application. Standard best-practices for deploying a node application apply.
 
@@ -22,4 +22,4 @@ Just as with any React-based application, there's a few issues to consider,
 ](https://hackernoon.com/optimising-your-application-bundle-size-with-webpack-e85b00bab579)
 	- [Two Quick Ways To Reduce React App’s Size In Production
 ](https://medium.com/@rajaraodv/two-quick-ways-to-reduce-react-apps-size-in-production-82226605771a)
-* The tendering performance of your user's browser is going to matter. If they're on an older browser, performance may degrade.
+* The rendering performance of your user's browser is going to matter. If they're on an older browser, performance may suffer.
