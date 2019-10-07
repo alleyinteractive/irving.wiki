@@ -27,23 +27,13 @@ The following are required for Irving core to work,
 Debugging isn't required, but it is useful when developing.
 * `DEBUG=render:*,server:*,services:*,components,sagas:*`
 
-## Install Node, NPM, and Irving
-Install [node LTS](https://nodejs.org/en/) and NPM (comes with node). Once ready, navigate to your cloned Irving directory and run `npm install`.
+## Install and develop on Irving
+Once ready, navigate to your cloned Irving directory and run `npm install`.
 
 ### Run Locally
-Run `npm run dev` in your local Irving app. If you have Chrome installed, it should open automatically to the URL you've set to for the `ROOT_URL` environmental variable.
+Run `npm run dev` in your local Irving app. If you have Chrome installed, it should open automatically to the URL you've set to for the `ROOT_URL` environmental variable. If this doesn't happen automatically, navigate to `http://localhost:3001` in your browser.
 
-After running `npm run dev`, navigate to `http://localhost:3001` in your browser.
-
-Environment variable values can be modified by creating a `.env` file in the root of the project.
-
-## Package for Deployment
-When you're ready to deploy your app, run `npm run build` locally to generate production-ready versions of Irving's scripts or instruct your CI/CD or deployment tool of choice to build your app for you.
-
-
-### Setup
-1. `npm install`
-
+**See the docs on [Deploying a new Project](Deploying-a-New-Project) When you're ready to deploy your app.**
 
 # More about local development
 When Irving is run in dev mode a different set of Express.js middleware is loaded to help facilitate the expected development experience. The involved middleware are the same middleware that power webpack-dev-server.js.
