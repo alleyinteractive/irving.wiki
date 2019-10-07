@@ -1,5 +1,5 @@
 # What is Irving Core?
-Irving Core is a ReactJS based, isomorphically rendered, headless CMS frontend application. Irving allows quick and easy development of headless/decoupled websites. to help you render your CMS content in a more modern, performant way that users have come to expect.
+Irving Core is a [React](https://reactjs.org) based, [isomorphically rendered](Isomorphic-Rendering), headless CMS frontend application. Irving allows quick and easy development of headless/decoupled websites. to help you render your CMS content in a more modern, performant way that users have come to expect.
 
 In order to support development and production, there are a number of Irving packages, design/development patterns, and libraries that work together to create a powerful ecosystem of development tools.
 
