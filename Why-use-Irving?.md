@@ -13,11 +13,11 @@
 * With a [library of standardized components](https://github.com/alleyinteractive/irving/tree/production/components) following atomic design principals, you can write code quicker following our opinionated approaches. You can mix-and-match core components with your own,  or opt to have total control and ignore them entirely.
 
 ## WordPress Integration
-Irving is designed to work with any backend that can provide data in a JSON format, but our WordPress integration is currently the most robust and well-tested. We have a library of helpful WordPress components that easily hook into Irving's React equivalents, allowing you to focus on building out the WordPress functionality you need and let Irving worry about efficient rendering. Some of what we've built already:
+Irving is designed to work with any backend that can provide data in a JSON format, but our [WordPress integration](WordPress-Integration) is currently the most robust and well-tested. We have a library of helpful [WordPress components](https://github.com/alleyinteractive/wp-components/) that easily hook into Irving's React equivalents, allowing you to focus on building out the WordPress functionality you need and let Irving worry about efficient rendering. Some of what we've built already:
 * Images
 * Social links and sharing
-* Form handling
-* Persistent Audio Player
+* [Form handling](Forms)
+* [Persistent Audio Player](Persistent-Audio-Player)
 * Flexible and extensible methods for adding elements to your document `<head />`
 * Starters for various third-party integrations, including GTM, GA, Parse.ly, and Disqus
 * WordPress previews
