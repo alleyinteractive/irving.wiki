@@ -1,3 +1,12 @@
+One of the primary concerns of Irving is performance ability to scale gracefully. In an ideal Irving project most (if not all) of the business logic is offloaded to the API layer. This keeps Irving performant and optimized for speed.
+
+Irving's pros and cons around performance and scaling are going to be true for any node application. Standard best-practices for deploying a node application apply.
+
+Here are some resources to consider and become familiar with,
+* [Best Practices for Node.js Development](https://devcenter.heroku.com/articles/node-best-practices), Heroku Documentation
+* [Node.js Best Practices](https://github.com/goldbergyoni/nodebestpractices), Built and maintained by the Steering Committee and Collaborators
+* [Node.js Best Practices](https://www.codementor.io/mattgoldspink/nodejs-best-practices-du1086jja), by Matt Goldspink
+
 # Scaling
 Scaling with Irving is similar to horizontal scaling for any Node application. We recommend a load balancer with caching that would distribute traffic amongst any number of node processes.
 
@@ -8,8 +17,9 @@ Scaling with Irving is similar to horizontal scaling for any Node application. W
 
 # Gotchas
 Just as with any React-based application, there's a few issues to consider,
-
-* Big bundle to download.
-* Client's browser is going to matter.
-* The markup you write + packages you rely on matter a lot for performance. bad package = bad performance. NPM is a double edged sword.
-
+* NPM is a double edged sword. Using NPM packages will help speed development and offer grate functionality, but the size of the production bundle will increase as a result. As with other node applications like Irving, the bundle will need to download fully and can create a bottleneck (we recommend caching your bundle).
+	- [Optimizing your application bundle size with webpack
+](https://hackernoon.com/optimising-your-application-bundle-size-with-webpack-e85b00bab579)
+	- [Two Quick Ways To Reduce React App’s Size In Production
+](https://medium.com/@rajaraodv/two-quick-ways-to-reduce-react-apps-size-in-production-82226605771a)
+* The tendering performance of your user's browser is going to matter. If they're on an older browser, performance may degrade.
