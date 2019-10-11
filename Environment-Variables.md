@@ -18,6 +18,8 @@ automatically deleted, defaults to 5 minutes
 * `PROXY_URL` - URL to proxy all local development server requests through.
 * `HTTPS_KEY_PATH` - Path to tls key relative to current home directory. 
 * `HTTPS_CERT_PATH` - Path to tls cert relative to current home directory.
+* `CONFIG_FORCE_TRAILING_SLASHES` - Redirects any server-side rendered url that is missing a trailing slash to a url that includes one and adds a trailing slash to all internal links on the client side.
 
 #### Extra Query Params
-Any environment variable that is prefixed with `API_QUERY_PARAM_`, for example `API_QUERY_PARAM_MARKET=india`, will be mapped to a query param with the prefix stripped out and the parameter name transformed to lowercase. This will allow you to add extra query parameters to all components requests.
+* Any environment variable that is prefixed with `API_QUERY_PARAM_`, for example `API_QUERY_PARAM_MARKET=india`, will be mapped to a query param with the prefix stripped out and the parameter name transformed to lowercase. This will allow you to add extra query parameters to all components requests.
+* Any environmental variable that is prefixed with `CONFIG_`, for example `CONFIG_FORCE_TRAILING_SLASHES`, will be included in `process.env` on the server side or `__window__.ENV` on the client side. These variables should be used as feature flags and reserved for opting in or out of specific functionality.
