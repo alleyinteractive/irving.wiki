@@ -6,8 +6,8 @@ Building the React component in Irving prior to the API component means you will
 
 ## Study the API component in an endpoint.
 * Does the component exist in the expected endpoint?
-* Does it contain the expected name, config, and children?
-* Are the values of the name, config, and children as expected? Are the values the correct types?
+* Does it contain the expected name, config, children, and componentGroups?
+* Are the values of the name, config, children, and componentGroups as expected? Are the values the correct types?
 
 Having a clean, well-organized API component in the endpoint smooths the way for creating your component in Irving.  
 
@@ -25,6 +25,9 @@ In this example, we're going to build a Byline component. Its API component has 
        "name": "alley"
       },
       "children": [],
+      "componentGroups": {
+        "default":[]
+      },
     },
 ```
 
@@ -74,6 +77,9 @@ Look at your component in the endpoint and identify the config object.  The keys
        "name": "alley"
       },
       "children": [],
+      "componentGroups": {
+        "default": []
+      }
     },
 ```
   
