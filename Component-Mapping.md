@@ -2,7 +2,7 @@
 
 Irving maps components in the API to React components on the frontend via a component map (`componentMap.js`). Irving core includes a prebuilt component map to get you started. Components will not render unless they appear in the component map.
 
-To map an API component to a React component, identify the name of each component and add them as a key-value pair to the component map.  
+To map an API component to a React component, identify the name of each component and add them as a key-value pair to the component map.
 
 ## Identifying the name of an API component
 
@@ -41,21 +41,24 @@ The name of the React component in the example below is "Byline." React componen
 ```
 ## Mapping The Components
 
-To map, the component, open your `componentMap.js`file, located in the `config` directory. 
+To map, the component, open your `componentMap.js`file, located in the `config` directory.
 
-First, import your React component at the top of your file: `import Byline from 'components/byline'.` It is an Irving best practice to import components in alphabetical order by name.
-
-Next, add your API component and React component to the `componentMap` object below the import statement. In our example below, additional key-value pairs are shown for context.
+Next, add your API component and React component to the `componentMap` object below the import statement. You may also re-map Irving core components to a new key or import core components that are no included in the map to begin with. Irving core includes a handy `@component` alias for importing components (illustrated below).
 
 ```js
-    /**
-     * Defines which React component to render for each received API component.
-     */
-    export const componentMap = {
-      'admin-bar': Placeholder,
-      body: withLoader(Body, PlaceholderLoading),
-      byline: Byline,
+import Byline from 'components/byline';
+import Link from '@components/link';
+
+/**
+  * Defines which React component to render for each received API component.
+  */
+const componentMap = {
+  'my-link': Link,
+  byline: Byline,
+};
+
+export default componentMap;
 ```
 
-A React component can map to more than one API component. Each API component can map to only one React component. 
+A React component can map to more than one API component. Each API component can map to only one React component.
 
