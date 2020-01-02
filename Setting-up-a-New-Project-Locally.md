@@ -40,6 +40,8 @@ The following are required for Irving core to work,
 Debugging isn't required, but it is useful when developing.
 * `DEBUG=render:*,server:*,services:*,components,sagas:*`
 
+### Create an `irving.config.js` and/or `irving.config.server.js` file.
+Each of these files are used for configuring and extending different features of Irving core. Documentation and details on available config fields can be found [here](Configuration).
 
 ### Install and activate the [`wp-irving`](https://github.com/alleyinteractive/wp-irving) plugin
 (For this section, we're assuming you already have a WordPress install setup and ready to act as your data layer/CMS for Irving; we recommend using [VVV](https://github.com/Varying-Vagrant-Vagrants/VVV), [Docker](https://docs.docker.com/compose/wordpress/) or [Lando](https://github.com/lando/lando/tree/master/examples/wordpress) for local development.)
