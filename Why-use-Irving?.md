@@ -1,7 +1,7 @@
 ## Easy to get up and running
 
-* Irving offloads as much as possible to the CMS, it focuses on being a frontend rendering engine.
-* Irving doesn't care about your routing; it passes a path back to your CMS and the CMS handles routing however it sees fit. This avoids having to maintain duplicate routing logic (on the frontend for requests and in the backend for generating permalinks).
+* Irving offloads as much as possible to the CMS and focuses on being a frontend rendering engine.
+* Irving doesn't care about your routing—it passes a path back to your CMS and the CMS handles routing however it sees fit. This avoids having to maintain duplicate routing logic (on the frontend for requests and in the backend for generating permalinks).
 * Irving is responsible for rendering components and not much else; its simplicity makes it performant and easy-to-maintain.
 
 ## Easy to query and manage app data
