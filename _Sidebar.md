@@ -40,3 +40,4 @@ Documentation
 	1. Styleguide (coming soon)
 	1. [Styling Components](Styling-Components)
 1. [WordPress Integration](WordPress-Integration)
+1. [Creating Your Own Extension Package](Creating-a-Package)
