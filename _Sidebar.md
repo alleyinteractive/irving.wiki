@@ -37,6 +37,5 @@ Documentation
 	1. [SEO](Search-Engine-Optimization-Considerations)
 	1. Styleguide (coming soon)
 	1. [Styling Components](Styling-Components)
-1. [Irving Libraries](core-libraries)
-	1. [Persistent Audio Player](Persistent-Audio-Player)
+1. [Irving Packages](Packages)
 1. [WordPress Integration](WordPress-Integration)
