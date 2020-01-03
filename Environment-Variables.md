@@ -1,5 +1,5 @@
 # Environment Variables
-* * `ROOT_URL` **required** - The root url the app is served from. This value is required to prevent webpack assets from 404ing when the app isn't served from the root of a site.
+* `ROOT_URL` **required** - The root url the app is served from. This value is required to prevent webpack assets from 404ing when the app isn't served from the root of a site.
 * `API_ROOT_URL` **required** - URL at which your components endpoint can be accessed.
 * `APP_ROOT` - Absolute path to the directory in which this app will be executed.
 This path will be included in the build and be used to resolve the location of your configuration files and express.js view templates. By default, this variable will be set to `process.cwd()`. This variable is only required if you are building your app in a separate location from where it will be run.
