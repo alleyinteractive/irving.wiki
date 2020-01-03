@@ -3,6 +3,8 @@ Documentation
 
 1. [Why Irving?](Why-use-Irving%3F)
 1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
+        1. [Configuration](Packages)
+        1. [Irving Extension Packages](Packages)
 1. Deployment
 	1. [Understanding a Production Deploy](Deploying-a-New-Project)
 	1. AWS (coming soon)
@@ -37,5 +39,4 @@ Documentation
 	1. [SEO](Search-Engine-Optimization-Considerations)
 	1. Styleguide (coming soon)
 	1. [Styling Components](Styling-Components)
-1. [Irving Packages](Packages)
 1. [WordPress Integration](WordPress-Integration)
