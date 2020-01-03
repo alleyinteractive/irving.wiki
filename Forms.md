@@ -1,4 +1,4 @@
-Irving core comes with a collection of helper components for creating and handling forms. These helpers apply both for forms that are handled entirely within the front-end app and forms that need to be submitted to and handled by your CMS. Below is a list of these helpers and how they're used.
+Irving's [form package](https://www.npmjs.com/package/@irvingjs/forms) comes with a collection of helper components for creating and handling forms. These helpers apply both for forms that are handled entirely within the front-end app and forms that need to be submitted to and handled by your CMS. Below is a list of these helpers and how they're used.
 
 ## `withFormHandler` higher-order component
 This is the primary helper you'll need to manage any form within Irving. This component provides several pieces of useful functionality:

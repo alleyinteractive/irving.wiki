@@ -1,4 +1,4 @@
-Irving comes with an API for fetching and managing data external to the core Irving `components` endpoint. This is used by the [Async Data Loader](Async-Data-Loading), and is particularly useful for loading large amounts of data without sacrificing initial page loads. Due to the async nature of this, the data API will only work client-side when JavaScript is enabled.
+Irving comes with an API for fetching and managing data external to the core Irving `components` endpoint. This is used by the [Async Data Loader](Async-Data-Loading), and is particularly useful for loading large amounts of data without sacrificing performance on initial page loads. Due to the async nature of this, the data API will only work client-side when JavaScript is enabled.
 
 # Creating a new endpoint
 When initializing the `withData` higher-order component, you'll be required to provide information about the endpoint from which the data will be retrieved. This can take one of three different formats:
@@ -7,7 +7,7 @@ When initializing the `withData` higher-order component, you'll be required to p
 // Retrieves data from endpoint at https://irving.dev/wp-json/v1/data/my-component/
 withData('my-component')(MyComponent);
 ```
-* An arbitrary path of your choice beginning with your `API_ROOT_URL`. To use this format, supply a path as the first parameter to `withData`. Example: 
+* An arbitrary path of your choice beginning with your `API_ROOT_URL`. To use this format, supply a path as the first parameter to `withData`. Example:
 ```javascript
 // Retrieves data from endpoint at https://irving.dev/wp-json/v1/my-endpoint/other-things
 withData('/my-endpoint/other-things')(MyComponent);

@@ -1,3 +1,0 @@
-A persistent audio player is one of the most unique features that Irving offers. Since Irving functions as a single page application after being hydrated, we can easily offer an audio player that travels with the user and offers a seamless experience.
-
-This functionality is currently in Core Irving, but will be refactored to an NPM package in the 1.0 release, along with detailed documentation on how to implement it.

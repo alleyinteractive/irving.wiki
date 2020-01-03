@@ -1,0 +1,181 @@
+Irving core allows for customization of its functionality beyond the [component map](Component-Mapping.md) through an optional configuration file. Below is documentation on each available config field, how Irving uses that field internally, and how you might use it to customize an Irving app or plugin.
+
+Due to Irving being an isomorphically-rendered app, configuration is split into two files: `irving.config.js` for files included in the webpack build, and `irving.config.server.js` for server-side only files that are not included in the build. The documentation below includes notes about which fields are available in which config file.
+
+# Config Fields
+
+* **`name`** (both configs): Name of your app or plugin.
+* **`babelConfig`** (`irving.config.server.js`): Modify Irving's core babel configuration object. Expects a function that recieves Irving's core Babel configuration object and returns a valid Babel configuration containing your modifications. You might use this config field to add babel plugins and transforms for use in your app or modify Irving's core configuration to better suit your needs. Example:
+```javascript
+module.exports = (config) => {
+  const { plugins } = config;
+
+  config.plugins = plugins.concat(
+    require.resolve('babel-plugin-styled-components')
+  );
+
+  return config;
+};
+
+```
+* **`cacheService`** (`irving.config.server.js`): Customize service used for caching component endpoint responses. Default service is [Redis](Caching.md), configuration for which can be added via environmental variables. This config field can only be modified once and expects a function that returns an object containing caching methods (see cache service docs).
+* **`customizeServer`** (`irving.config.server.js`): Customize Irving's express server. Expects a function that will receive the express `app` for you to modify. Example:
+```javascript
+module.exports = function customizeServer(app) {
+  app.get('/my-fun-route', routeHandler);
+}
+```
+* **`customizeDevServer`** (`irving.config.server.js`): Customize Irving's development express server that will run when using the `irving dev` command. Expects a function that will receive the express `app` for you to modify.
+* **`customizeProdServer`** (`irving.config.server.js`): Customize Irving's production express server that will run when using the `irving start` command. Expects a function that will receive the express `app` for you to modify.
+* **`defaultState`** (`irving.config.js`): Customize Irving's default redux state. Expects a function that returns an object containing default state fields that will be merged into Irving's defaults. Example:
+```javascript
+const getDefaultState = () => ({
+  form: {
+    submitting: false,
+    submitted: false,
+    failed: false,
+    validation: {},
+    redirect: '',
+  },
+});
+
+export default getDefaultState;
+
+```
+* **`envWhitelist`** (`irving.config.server.js`): Customize the whitelist of environmental variables that are passed to Irving's client-side javascript bundle. Expects a function that receives an array of strings corresponding to Irving's default whitelisted env vars and returns an array containing any new env vars you need to add.
+```javascript
+const getEnvWhitelist = () => ([
+  'MY_NEW_ENV_VAR',
+]);
+
+export default getEnvWhitelist;
+```
+* **`forceTrailingSlashes`**: Boolean for determining whether or not to add a trailing slash to any internal (same host) URL that doesn't currently have one.
+* **`getAppTemplateVars`** (`irving.config.js`): Customize template variables that are passed to Irving's server-rendered `app.ejs` file. Expects a function that receives an object of template variables and returns and object of your customized template variables that will be merged into Irving's defaults. Irving will pass in two template vars for you to use/modify as necessary: `Wrapper` and `irvingHead`.
+** `Wrapper` is the App wrapper component that will be rendered to a string.
+** `irvingHead` is a string containing the necessary `<script>`, `<link>`, etc. tags necessary for Irving to render. Overwrite this variable at your own risk, but feel free to add to it.
+Example:
+```javascript
+import React from 'react';
+import { ServerStyleSheet } from 'styled-components';
+
+export default function getAppTemplateVars(templateVars) {
+  const sheet = new ServerStyleSheet();
+  const {
+    irvingHead,
+    Wrapper: AppWrapper,
+  } = templateVars;
+
+  return {
+    Wrapper: () => sheet.collectStyles(
+      <AppWrapper />
+    ),
+    irvingHead: () => `${irvingHead}${sheet.getStyleTags()}`,
+  };
+}
+```
+* **`getErrorTemplateVars`** (`irving.config.js`): Customize template variables that are passed to Irving's server-rendered `error.ejs` file. Expects a function that receives an object of template variables and returns and object of your customized template variables that will be merged into Irving's defaults. This variables passed to this function are the same as `getAppTemplateVars`: `Wrapper` and `irvingHead`.
+* **`logService`** (`irving.config.server.js`): Customize service used for logging messages and debugging code. Default service uses the [debug package](https://www.npmjs.com/package/debug). This config field can only be modified once and expects a function that receives a debug namespace and returns an object containing functions for each log level (see the log service docs).
+* **`monitorService`** (`irving.config.server.js`): Customize service used for sending data to a monitoring tool. Default service uses the [newrelic](https://www.npmjs.com/package/newrelic) and can be configured using environmental variables. This config field can only be modified once and expects a function that returns an object containing monitoring methods (see monitor service docs).
+* **`packages`** (both configs): Array of configurations pulled from irving packages. Package configurations can contain the same configuration keys listed here (with the exception of the `packages` key itself). Depending on the package, you may need to add a package to both your `irving.config.js` and `irving.config.server.js`.
+Example:
+```javascript
+// irving.config.js
+import styledComponentsConfig from '@irvingjs/styled';
+
+const irvingConfig = {
+  name: 'irving-test',
+  packages: [
+    styledComponentsConfig,
+  ],
+};
+
+export default irvingConfig;
+
+// irving.config.server.js
+const styledComponentsConfig = require('@irvingjs/styled');
+
+module.exports = {
+  name: 'irving-test',
+  packages: [
+    styledComponentsConfig,
+  ],
+};
+```
+* **`postcssConfig`** (`irving.config.server.js`): Customize the `postcss` configuration provided by the `@irvingjs/postcss` package. Example:
+```javascript
+const colorFunction = require('postcss-color-function');
+
+module.exports = () => ({
+  plugins: [
+    'postcss-color-function',
+  ]
+});
+```
+* **`reducers`** (`irving.config.js`): Customize Irving's core reducers, used in combination with the `defaultState` config field. Expects a function that receives an object of reducers and returns an object containing new/customized reducers in which the object keys correspond to a top-level state slice and the object values are the reducers themselves. Example:
+```javascript
+import playerReducer from './playerReducer';
+import player from './defaultState';
+
+export default function getReducers() {
+  return {
+    player: playerReducer,
+  };
+}
+```
+* **`webpackConfig`** (`irving.config.server.js`): Customize Irving's internal webpack config. Expects a function that receives Irving's core webpack config as it's first parameter and the current `mode` (`production` or `development`) as its second parameter. This function should return your modified webpack config. Example:
+```javascript
+// in config/getWebpackConfig.js
+module.exports = (configs) => (
+  // Map through both server and client configs.
+  configs.map((config) => {
+    config.module.rules.push({
+      test: /\.scss$/,
+      use: [
+          'css-loader',
+          'sass-loader',
+      ],
+    },);
+
+    return config;
+  })
+);
+```
+* **`sagas`** (`irving.config.js`): Customize Irving's core sagas. Expects a function that recieves Irving's core sagas and returns an updated array of sagas. Example:
+```javascript
+// in /sagas/index.js
+import { takeLatest } from 'redux-saga/effects';
+import { MY_ACTION } from 'actions/types';
+import watchMyAction from './formSaga';
+
+export default function getSagas() {
+  return [
+    takeLatest(MY_ACTION, watchMyAction),
+  ];
+}
+
+// in irving.config.js
+import getSagas from 'sagas';
+
+export default {
+  sagas: getSagas,
+};
+```
+* **`startServer`** (`irving.config.server.js`): Customize functionality run in order to start Irving's express server. This config field can only be modified once, and expects a function receiving Irving's core express `app` object. Note that if your `startServer` function returns a falsy value, Irving will fall back to its default logic for starting the express server. Example:
+```javascript
+const { server } = require('@automattic/vip-go');
+
+module.exports = function startServer(app) {
+  let vipServer;
+
+  if ('development' !== NODE_ENV) {
+    vipServer = server(app, { PORT });
+    vipServer.listen();
+  }
+
+  return vipServer;
+};
+
+```
+* **`stylelintConfig`** (`irving.config.server.js`): Customize Irving's core configuration for stylelint `css` linting. Expects a function that receives Irving's core stylelint configuration and returns an object containing your updated configuration.
+* **`styleguideConfig`** (`irving.config.server.js`): Customize Irving's core configuration for `react-styleguidist` provided via the `@irvingjs/styleguide` package. Expects a function that receives Irving's core styleguide configuration and returns an object containing your updated configuration.

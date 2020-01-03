@@ -5,12 +5,36 @@ VIP Go's enterprise WordPress solutions serve some of the largest sites on the i
 * [Coordinate setup with VIP](Deploying-on-VIP-Go#coordinating-with-vip)
 
 # Project Setup
-Automattic engineers will setup two repos for you, a [WordPress repo](https://wpvip.com/documentation/vip-go/understanding-your-vip-go-codebase/), and an Irving repo. You can fork/push this repo to the Irving equivalent that they provide.
+Automattic engineers will setup two repos for you, a [WordPress repo](https://wpvip.com/documentation/vip-go/understanding-your-vip-go-codebase/). Your Irving repo will need to make use of the `@irvingjs/vip-go` package:
+1. `npm install @irvingjs/vip-go --save`
+2. VIP has their own NPM package which the Irving VIP Go package implements. In order for VIP's preflight checks to pass, you will need to add this package to your `package.json` as well via `npm install @automattic/vip-go --save`
+3. Add the VIP Go package configuration to your local project configuration files:
+In your `irving.config.js` file:
+```javascript
+import vipGoConfig from '@irvingjs/vip-go';
 
-### Updating to use the VIP Go package
-VIP has an [NPM package](https://www.npmjs.com/package/@automattic/vip-go) that offers some additional functionality that is required for Irving to work well with VIP's infrastructure. These will replace Irving's defaults.
+const config = {
+  packages: [
+    vipGoConfig,
+  ]
+}
+
+export default config;
+```
+
+In your `irving.config.server.js` file:
+```javascript
+const vipGoConfig = require('@irvingjs/vip-go');
+
+module.exports = {
+  packages: [
+    vipGoConfig,
+  ]
+}
+```
 
 **Modules**
+The Irving VIP Go package implements three main features:
 * server: a server that wraps your request handler or express app behind an easy to use interface
 * logger: a ready to use logger for your node applications with Kibana integration out of the box
 * newrelic: New Relic integration for applications on VIP Go
@@ -23,26 +47,7 @@ WordPress supports an [automated build and deploy process](https://wpvip.com/doc
 ## Using Travis
 
 ### Update `package.json` to trigger build scripts
-You'll want to modify your NPM scripts to conditionally run for VIP. You'll want to make the following changes to package.json
-
-*Remove the default `preinstall`, `postinstall`, and `build` scripts.*
-```
-"scripts": {
-    "build": "webpack --config config/webpack.config.js --mode production",
-    "preinstall": "npx check-node-version --package",
-    "postinstall": "npm run build",
-},
-```
-
-*Add the following scripts*
-_These will conditionally run the webpack build for VIP._
-```
-"scripts": {
-    "//": "Escape build script when in VIP Go context (built during CI)",
-    "build": "if [ -z $VIP_GO_APP_ID ]; then npm run webpack; else exit 0; fi",
-    "webpack": "webpack --config config/webpack.config.js --mode production",
-},
-```
+Complete the installation of the `@irvingjs/vip-go` package by modifying your `package.json` according to the [package documentation](https://github.com/alleyinteractive/irving/tree/master/packages/vip-go)
 
 ### Update .travis.yml build file
 To trigger the build process, we create a .travis.yml file. This follows VIP's conventions with some tweaks for Irving.
@@ -132,6 +137,6 @@ bash <(curl -s "https://raw.githubusercontent.com/Automattic/vip-go-build/master
 Coming soon.
 
 # Coordinating with VIP
-After you've done the above, you can open a ticket with VIP to finish the setup process. This will require them to 
+After you've done the above, you can open a ticket with VIP to finish the setup process. This will require them to
 * Ensure Travis or Circle is setup and running on the repo.
 * Your application is deploying from the `-built` branch.
