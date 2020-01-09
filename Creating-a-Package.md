@@ -87,7 +87,7 @@ module.exports = {
 };
 ```
 * **`irving.config.js`** and/or **`irving.config.server.js`**: Configuration for extending Irving core. Any configuration fields here, with the exception of a few (see [configuration docs](Configuration)) will be combined with configuration added by the user or other packages.
-* **`index.js`**: The main file of this package. This should most likely contain an export for each of your configuration files, as those are the files necessary for a user to incorporate your package into their project. However, if you have both config files you do not want imports from one config file to contaminate those of the other. Here is an example of how to prevent that from happening while still allowing user to simply `import config from '@irvingjs/your-package'`:
+* **`index.js`**: The main file of this package. This should most likely contain an export for each of your configuration files, as those are the files necessary for a user to incorporate your package into their project. However, if you have both config files you do not want imports from one config file to contaminate those of the other. Here is an example of how to prevent that from happening while still allowing the user to simply `import config from '@irvingjs/your-package'`:
 ```javascript
 if (! process.env.BROWSER) {
   module.exports = require('./irving.config.server.js');
