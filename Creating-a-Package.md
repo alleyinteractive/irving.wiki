@@ -4,7 +4,7 @@ In addition to setting up a project using Irving Core, you can also extend Irvin
 In essence, Irving extension packages are set up very similarly to an Irving project. They include various files required for the package functionality itself and can extend Irving's core functionality using an `irving.config.js` and/or `irving.config.server.js`. Note that packages should _not_ include a `componentMap.js` file. It should be left up to users to import and include package components in their project `componentMap.js` however they see fit and using whatever API name they choose. Below is a rundown of the required setup files.
 
 ### File requirements
-* **`package.json`**: Should contain information about this package in addition to depdendencies and dev dependencies. Below is an example of what this file might look like.
+* **`package.json`**: Should contain information about this package in addition to dependencies and dev dependencies. Below is an example of what this file might look like.
 ```json
 {
 	"name": "@irvingjs/postcss",
