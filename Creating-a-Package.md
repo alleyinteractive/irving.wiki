@@ -49,7 +49,7 @@ In essence, Irving extension packages are set up very similarly to an Irving pro
 }
 ```
 ** Note the `files` and its contents. This is a crucial field to configure as it will determine what files are published to NPM. Any files that are not required by the end user (like files for tests) should not be published.
-** `devDependencies` will most likely be very similar, if not exactly the same, between all Irving extension packages. `devDependencies` should include all packages necessary for writing tests and setting up babel, in addition to `@irvingjs/core` which is a necessary for developing all Irving extension packages.
+** `devDependencies` will most likely be very similar, if not exactly the same, between all Irving extension packages. `devDependencies` should include all packages necessary for writing tests and setting up babel, in addition to `@irvingjs/core` which is necessary for developing all Irving extension packages.
 ** `@irvingjs/core` is listed as a `peerDependency`. Lerna gets a bit confused if you set it as a `dependency`, and this is generally how packages relying on a core library are set up elsewhere (see a package like [`react-redux`](https://github.com/reduxjs/react-redux/blob/master/package.json) for example).
 ** The `publishConfig` field is necessary for [publishing with lerna](https://github.com/lerna/lerna/tree/master/commands/publish#per-package-configuration)
 ** `gitHead` is set automatically by lerna, avoid modifying this field by hand.
