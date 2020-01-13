@@ -3,7 +3,7 @@ Documentation
 
 1. [Why Irving?](Why-use-Irving%3F)
 1. [Setting up a New Project Locally](Setting-up-a-New-Project-Locally)
-    1. [Configuration](Packages)
+    1. [Configuration](Configuration)
     1. [Irving Extension Packages](Packages)
 1. Deployment
 	1. [Understanding a Production Deploy](Deploying-a-New-Project)
