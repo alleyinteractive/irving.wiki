@@ -42,13 +42,13 @@ const getDefaultState = () => ({
 export default getDefaultState;
 
 ```
-* **`envWhitelist`** (`irving.config.server.js`): Customize the whitelist of environmental variables that are passed to Irving's client-side javascript bundle. Expects a function that receives an array of strings corresponding to Irving's default whitelisted env vars and returns an array containing any new env vars you need to add.
+* **`envAllowlist`** (`irving.config.server.js`): Customize the allowlist of environmental variables that are passed to Irving's client-side javascript bundle. Expects a function that receives an array of strings corresponding to Irving's default allowlisted env vars and returns an array containing any new env vars you need to add.
 ```javascript
-const getEnvWhitelist = () => ([
+const getEnvAllowlist = () => ([
   'MY_NEW_ENV_VAR',
 ]);
 
-export default getEnvWhitelist;
+export default getEnvAllowlist;
 ```
 * **`forceTrailingSlashes`**: Boolean for determining whether or not to add a trailing slash to any internal (same host) URL that doesn't currently have one.
 * **`getAppTemplateVars`** (`irving.config.js`): Customize template variables that are passed to Irving's server-rendered `app.ejs` file. Expects a function that receives an object of template variables and returns and object of your customized template variables that will be merged into Irving's defaults. Irving will pass in two template vars for you to use/modify as necessary: `Wrapper` and `irvingHead`.
@@ -179,3 +179,4 @@ module.exports = function startServer(app) {
 ```
 * **`stylelintConfig`** (`irving.config.server.js`): Customize Irving's core configuration for stylelint `css` linting. Expects a function that receives Irving's core stylelint configuration and returns an object containing your updated configuration.
 * **`styleguideConfig`** (`irving.config.server.js`): Customize Irving's core configuration for `react-styleguidist` provided via the `@irvingjs/styleguide` package. Expects a function that receives Irving's core styleguide configuration and returns an object containing your updated configuration.
+* **`trailingSlashDenylist`** Provide an array of URLs or path strings (partial or complete) for which trailing slashes should not be automatically added. This config field only applies if `forceTrailingSlashes` is set to `true`. Expects an array that will be merged with the arrays for the same config field added via packages.
