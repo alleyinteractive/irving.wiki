@@ -31,6 +31,7 @@ Documentation
 	1. [Auth](Authentication)
 	1. [Async Data Loading](Async-Data-Loading)
 	1. [Caching](Caching)
+	1. Favicon (coming soon)
 	1. [Forms](Forms)
 	1. [HTTPS](HTTPS)
 	1. Integrating JS libraries (coming soon)
