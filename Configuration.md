@@ -176,7 +176,7 @@ module.exports = function startServer(app) {
   return vipServer;
 };
 ```
-  * Note:
+  * **Notes on `startServer`**:
     * If your `startServer` function returns a falsey value, Irving will fall back to its default logic for starting the express server.
     * This may seem like a good place to modify or add functionality to the express app (like additional routing). However, it may not work as expected in this function. Use the `customizeServer` property to globally modify the express app or the environment-specific `customizeDevServer` and/or `customizeProdServer`.
 * **`stylelintConfig`** (`irving.config.server.js`): Customize Irving's core configuration for stylelint `css` linting. Expects a function that receives Irving's core stylelint configuration and returns an object containing your updated configuration.
