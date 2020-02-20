@@ -162,7 +162,7 @@ export default {
 };
 ```
 * **`startServer`** (`irving.config.server.js`): Customize functionality for starting Irving's express server. This config field can only be modified once, and expects a function receiving Irving's core express `app` object.
-  * **Notes: **:
+  * **Notes**:
     * If your `startServer` function returns a falsey value, Irving will fall back to its default logic for starting the express server.
     * This may seem like a good place to modify or add functionality to the express app (like additional routing). However, it may not work as expected in this function. Use the `customizeServer` property to globally modify the express app or the environment-specific `customizeDevServer` and/or `customizeProdServer`.
 Example:
