@@ -1,8 +1,8 @@
-## What does Irving caching look like out of the box?
-Irving's default caching setup allows it to store the global app state for individual pages in a Redis database. This caching happens only on server-side renders and the cache can be busted via specific endpoints (see cache busting section below).
+## Overview
+Irving core has a caching service which caches all endpoint requests. Out of the box, this service uses Redis, and only supports the initial server side render.
 
 ## Why Cache?
-Caching allows Irving to serve data responses more quickly by pulling data from Redis instead of performing a full request to your CMS on every page load. This allows first-time, server-rendered requests (usually the slowest of all Irving requests to process) to load much more quickly.
+By serving the initial load from a cache local to the node application, we can save ourselves a full request to the cms. This allows first-time, server-rendered requests (usually the slowest of all Irving requests to process) to load much more quickly.
 
 ### Setup
 If the `REDIS_URL` environmental variable is set in your `.env` file, and the `ioredis` package is installed, caching will be enabled. In addition, you can set the `CACHE_EXPIRE` environmental variable to determine how long each entry will persist, in seconds. After setting up caching, your `.env` file might look like this:
@@ -11,6 +11,8 @@ If the `REDIS_URL` environmental variable is set in your `.env` file, and the `i
 REDIS_URL=192.168.50.8:6000
 CACHE_EXPIRE=600
 ```
+
+### VIP Go Setup
 
 ### Cache Busting
 Irving's Redis cache can be busted in several ways:
