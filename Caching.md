@@ -17,6 +17,7 @@ CACHE_EXPIRE=600
 When using the [VIP Go Irving package](https://github.com/alleyinteractive/irving/tree/master/packages/vip-go), the caching service will use [VIP's Redis Helper Library](https://github.com/Automattic/vip-go-node/tree/master/src/redis).
 
 VIP requires a password in addition to the url and port (and the key used by VIP is different than core Irving).
+_Note: VIP will set these up for you._
 * `REDIS_MASTER` - Host and port of redis instance (separated by :)
 * `REDIS_PASSWORD` - Password necessary for interacting with Redis instance.
 
