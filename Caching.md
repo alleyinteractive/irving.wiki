@@ -1,10 +1,11 @@
 ## Overview
-Irving core has a caching service which caches all endpoint requests. Out of the box, this service uses Redis, and only supports the initial server side render.
+Irving core has a service which caches Irving endpoint requests. Out of the box, this service uses Redis, and only supports the initial server side render.
 
-## Why Cache?
 By serving the initial load from a cache local to the node application, we can save ourselves a full request to the cms. This allows first-time, server-rendered requests (usually the slowest of all Irving requests to process) to load much more quickly.
 
-### Setup
+The entire response for a given endpoint is stored in Redis, and uses the request key as the cache key.
+
+### Enabling Core's Cache
 If the `REDIS_URL` environmental variable is set in your `.env` file, and the `ioredis` package is installed, caching will be enabled. In addition, you can set the `CACHE_EXPIRE` environmental variable to determine how long each entry will persist, in seconds. After setting up caching, your `.env` file might look like this:
 
 ```
@@ -12,13 +13,24 @@ REDIS_URL=192.168.50.8:6000
 CACHE_EXPIRE=600
 ```
 
-### VIP Go Setup
+### Caching on VIP Go 
+When using the [VIP Go Irving package](https://github.com/alleyinteractive/irving/tree/master/packages/vip-go), the caching service will use [VIP's Redis Helper Library](https://github.com/Automattic/vip-go-node/tree/master/src/redis).
 
-### Cache Busting
-Irving's Redis cache can be busted in several ways:
-- Hit the `/bust-entire-cache` endpoint to clear all of Redis
-- Hit the `/bust-endpoint-cache` endpoint with a particular path as a query param to bust the cache for a particular page/request.
+VIP requires a password in addition to the url and port (and the key used by VIP is different than core Irving).
+* `REDIS_MASTER` - Host and port of redis instance (separated by :)
+* `REDIS_PASSWORD` - Password necessary for interacting with Redis instance.
 
-Coming soon,
-- Send a `PURGE` request to a specific path to clear the cache for that path.
-- Ability to supply the Cache-Control headers from the endpoint.
+In addition to the Redis cache, VIP Go's infrastructure has a [Varnish page cache](https://wpvip.com/documentation/vip-go/caching-on-vip-go/#page-cache). Both the Redis and Varnish cache will automatically clear based on [VIP's caching logic](https://wpvip.com/documentation/vip-go/controlling-vip-go-page-cache/). Similar to a non-headless WordPress site, you may need to customize when the cache busting to meet your specific needs.
+
+The integration for VIP Go's cache busting is one of [WP Irving's integrations](https://github.com/alleyinteractive/wp-irving/blob/master/inc/integrations/class-vip-go.php).
+
+### Redis Cache Busting
+Irving core supports two custom routes to help bust the Redis cache. For WordPress builds, these will automatically be triggered as part of WP Irving.
+
+You can perform a GET request on,
+* `/bust-entire-cache` Clear entire cache.
+* `/bust-endpoint-cache?endpoint=/example-path/` Clear a specific route by passing the cache key (request path).
+
+### Roadmap
+* Ability to supply the Cache-Control headers from the endpoint.
+* Cache debugging module.
