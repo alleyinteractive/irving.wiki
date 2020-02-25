@@ -112,7 +112,7 @@ module.exports = () => ({
   ]
 });
 ```
-* **`proxyPassthrough`** (`irving.config.server.js`): Customize the list of passthrough proxies. Expects a function that returns an array of strings corresponding to the proxies you wish to configure. These strings can be glob patterns. See examples in [`http-proxy-middleware`](https://github.com/chimurai/http-proxy-middleware#example), the package underlying this functionality. Any URL that matches one of these proxy patterns will be handled by your CMS backend.
+* **`proxyPassthrough`** (`irving.config.server.js`): Customize the list of passthrough proxies. Expects a function that returns an array of strings corresponding to the proxies you wish to configure. These strings can be glob patterns. See examples in [`http-proxy-middleware`](https://github.com/chimurai/http-proxy-middleware#example), the package underlying this functionality. Any URL that matches one of these proxy patterns will be handled by your CMS backend. This can be good for functionality like `robots.txt` or RSS feeds.
 * **`reducers`** (`irving.config.js`): Customize Irving's core reducers, used in combination with the `defaultState` config field. Expects a function that receives an object of reducers and returns an object containing new/customized reducers in which the object keys correspond to a top-level state slice and the object values are the reducers themselves. Example:
 ```javascript
 import playerReducer from './playerReducer';
