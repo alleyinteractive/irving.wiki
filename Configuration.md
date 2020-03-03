@@ -18,7 +18,7 @@ module.exports = (config) => {
 };
 
 ```
-* **`cacheService`** (`irving.config.server.js`): Customize service used for caching component endpoint responses. Default service is [Redis](Caching.md), configuration for which can be added via environmental variables. This config field can only be modified once and expects a function that returns an object containing caching methods (see cache service docs).
+* **`cacheService`** (both configs): Customize service used for caching component endpoint responses. Default service is [Redis](Caching.md), configuration for which can be added via environmental variables. This config field can only be modified once and expects a function that returns an object containing caching methods (see cache service docs). NOTE: if you create your own cache service, you _must_ include it in both `irving.config.js` and `irving.config.server.js` or the core cache service will be used as a fallback in some places.
 * **`customizeServer`** (`irving.config.server.js`): Customize Irving's express server. Expects a function that will receive the express `app` for you to modify. Example:
 ```javascript
 module.exports = function customizeServer(app) {
@@ -76,7 +76,9 @@ export default function getAppTemplateVars(templateVars) {
 ```
 * **`getErrorTemplateVars`** (`irving.config.js`): Customize template variables that are passed to Irving's server-rendered `error.ejs` file. Expects a function that receives an object of template variables and returns and object of your customized template variables that will be merged into Irving's defaults. This variables passed to this function are the same as `getAppTemplateVars`: `Wrapper` and `irvingHead`.
 * **`logService`** (`irving.config.server.js`): Customize service used for logging messages and debugging code. Default service uses the [debug package](https://www.npmjs.com/package/debug). This config field can only be modified once and expects a function that receives a debug namespace and returns an object containing functions for each log level (see the log service docs).
+NOTE: if you create your own log service, you _must_ include it in both `irving.config.js` and `irving.config.server.js` or the core log service will be used as a fallback in some places.
 * **`monitorService`** (`irving.config.server.js`): Customize service used for sending data to a monitoring tool. Default service uses the [newrelic](https://www.npmjs.com/package/newrelic) and can be configured using environmental variables. This config field can only be modified once and expects a function that returns an object containing monitoring methods (see monitor service docs).
+NOTE: if you create your own monitor service, you _must_ include it in both `irving.config.js` and `irving.config.server.js` or the core monitor service will be used as a fallback in some places.
 * **`packages`** (both configs): Array of configurations pulled from irving packages. Package configurations can contain the same configuration keys listed here (with the exception of the `packages` key itself). Depending on the package, you may need to add a package to both your `irving.config.js` and `irving.config.server.js`.
 Example:
 ```javascript
