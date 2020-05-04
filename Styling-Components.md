@@ -23,11 +23,11 @@ export default withStyles(styles)(Button);
 # Component theming
 All methods of styling offer the ability to theme your components. This is accomplished via importing `@components/hoc/withThemes` for vanilla or PostCSS styles, and `@irvingjs/styled/components/hoc/withThemes` for styled components. Below are examples of what a themed component might look like for each styling option. In both cases, themes are provided via an object in which each key is a theme name and each value is that theme's stylesheet. A `default` key should be provided to determine what theme should be used if none is specified.
 
-PostCSS or vanilla CSS themes:
+**PostCSS or vanilla CSS themes:**
 ```javascript
 import React from 'react';
 import { withStyles } from 'critical-style-loader/lib';
-import withThemes from 'components/hoc/withThemes';
+import withThemes from '@components/hoc/withThemes';
 import styles from './styles.css';
 import theme1Styles from './theme1.css';
 import theme2Styles from './theme2.css';
@@ -57,4 +57,46 @@ const wrapWithThemes = withThemes('Button',
 export default wrapWithThemes(wrapWithStyles(Button));
 ```
 
-Styled Components themes:
+**Styled Components themes:**
+```javascript
+import React from 'react';
+import withThemes from '@irvingjs/styled/components/hoc/withThemes';
+import themeMap from './themeMap';
+
+const ThemedComponent = (props) => {
+  const {
+    theme,
+    children,
+  } = props;
+  const { ThemeWrapper } = theme;
+
+  return (
+    <ThemeWrapper>
+      {children}
+    </ThemeWrapper>
+  );
+};
+
+export default withThemes(themeMap)(Button));
+```
+
+Where `themeMap` would look something like:
+```javascript
+import * as styles from './styles.js';
+import * as theme1Styles from './theme1.js';
+import * as theme2Styles from './theme2.js';
+
+export default {
+  default: styles,
+  theme1: theme1Styles,
+  theme2: theme2Styles,
+};
+```
+
+As the above illustrates, the themeMap has one main requirement: each theme must be an object of styled components in which keys correspond to the name of that component. In this case, we are setting it up so each theme's is located in its own JS module that contains only named exports, meaning we can use a `* as ...` import to assign the theme's exports to an object for use in our `themeMap`.
+
+You may be asking "Doesn't Styled Components already include theming functionality?" and, if so, you are correct! Styled Components does have a [setup for themes built in](https://styled-components.com/docs/advanced#theming). Styled components' theming setup relies on a special `theme` object in props that can be used in your styled component definitions to return different styles.
+
+However, what if you have a _lot_ of styles that differ between themes? You might end up with very cluttered styled components definitions, with a lot of `background-color: ${props.theme.bgColor};` or similar. Irving's `withThemes` HOC addresses this issue by allowing users to completely override a give Styled Component with their own. In the above example, `ThemeWrapper` could have completely different styles between themes as they would be different styled components.
+
+In short, Styled Components' built-in theming functionality and Irving's are complementary. However, the two should not be used together in the same component as they both require a `theme` prop that might clash if both were used.
