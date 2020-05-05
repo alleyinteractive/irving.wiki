@@ -105,7 +105,7 @@ In short, Styled Components' built-in theming functionality and Irving's are com
 There are quite a few components that exist in Irving core for you to make use. However, what if you need to modify or overwrite Core's styles? We have higher-order components for that purpose in both core and the Styled Components package. All core components make use of this higher-order component already to create an additional named export in each component. This export is a function allowing you to pass in a custom theme object. Examples:
 
 PostCSS or Vanilla CSS:
-```
+```javascript
 // components/button.js
 import { themeButton } from '@components/helpers/button';
 import myCustomStyles from './styles.css';
@@ -114,7 +114,7 @@ export default themeButton({ myCustomTheme: myCustomStyles });
 ```
 
 Styled Components:
-```
+```javascript
 // components/image.js
 import { themeImage } from '@irvingjs/styled/components/image';
 import * as myCustomStyles from './styles.js';
