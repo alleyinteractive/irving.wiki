@@ -100,3 +100,28 @@ You may be asking "Doesn't Styled Components already include theming functionali
 However, what if you have a _lot_ of styles that differ between themes? You might end up with very cluttered Styled Components definitions, with a lot of `background-color: ${props.theme.bgColor};` or similar. Irving's `withThemes` HOC addresses this issue by allowing users to completely override a given Styled Component with their own. In the above example, `ThemeWrapper` could have completely different styles between themes as they would be different Styled Components.
 
 In short, Styled Components' built-in theming functionality and Irving's are complementary. However, the two should not be used together in the same component as they both require a `theme` prop that might clash if both were used.
+
+## Theming core components
+There are quite a few components that exist in Irving core for you to make use. However, what if you need to modify or overwrite Core's styles? We have higher-order components for that purpose in both core and the Styled Components package. All core components make use of this higher-order component already to create an additional named export in each component. This export is a function allowing you to pass in a custom theme object. Examples:
+
+PostCSS or Vanilla CSS:
+```
+// components/button.js
+import { themeButton } from '@components/helpers/button';
+import myCustomStyles from './styles.css';
+
+export default themeButton({ myCustomTheme: myCustomStyles });
+```
+
+Styled Components:
+```
+// components/image.js
+import { themeImage } from '@irvingjs/styled/components/image';
+import * as myCustomStyles from './styles.js';
+
+export default themeImage({ myCustomTheme: myCustomStyles });
+```
+
+As you can see, in both cases we're importing a new named export titled `theme[componentName]`. We are then importing our custom styles, assigning them to an object key corresponding to our theme name, and passing it into the imported function.
+
+**NOTE:** You may also assign your custom styles to the `default` key, in which case your custom styles will override any styles in core completely and be used as the default for that component.
