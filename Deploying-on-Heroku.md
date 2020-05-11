@@ -12,6 +12,7 @@ From the "Deploy" tab, connect your repo using your favorite platform.
 # Set Environment Variables
 Under "Settings" you'll see the "Config Vars". Reveal the config vars, and enter your `API_ROOT_URL` and `ROOT_URL`.
 [[https://github.com/alleyinteractive/irving/blob/production/documentation/screenshots/heroku-deploy/heroku-add-vars.png|alt=Create your application]]
+You may also need the `APP_ROOT` variable, which should be `/app`.
 
 ## Other settings
 There may be other environment variables or domains you want mapped in Heroku. Refer to the official [Heroku docs](https://devcenter.heroku.com/articles/getting-started-with-nodejs) for more info.
