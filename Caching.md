@@ -3,7 +3,7 @@ Irving core has a service which caches Irving endpoint requests. Out of the box,
 
 By serving the initial load from a cache local to the node application, we can save ourselves a full request to the CMS. This allows first-time, server-rendered requests (usually the slowest of all Irving requests to process) to load much more quickly.
 
-The entire response for a given endpoint is stored in Redis, and uses the request key as the cache key.
+The entire response for a given endpoint is stored in Redis, and uses keys in the format `components-endpoint:${endpoint}. Example: `components-endpoint:path=/context=site`
 
 ### Enabling Core's Cache
 If the `REDIS_URL` environmental variable is set in your `.env` file, and the `ioredis` package is installed, caching will be enabled. In addition, you can set the `CACHE_EXPIRE` environmental variable to determine how long each entry will persist, in seconds. After setting up caching, your `.env` file might look like this:
