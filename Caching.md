@@ -5,15 +5,22 @@ By serving the initial load from a cache local to the node application, we can s
 
 The entire response for a given endpoint is stored in Redis, and uses keys in the format `components-endpoint:${endpoint}. Example: `components-endpoint:path=/context=site`
 
-### Enabling Core's Cache
-If the `REDIS_URL` environmental variable is set in your `.env` file, and the `ioredis` package is installed, caching will be enabled. In addition, you can set the `CACHE_EXPIRE` environmental variable to determine how long each entry will persist, in seconds. After setting up caching, your `.env` file might look like this:
+### Setup
+To set up Redis you need to install the `ioredis` and add an environmental variable to your `.env` file. Below are all the environmental variables for redis:
+
+* `REDIS_URL` or `REDIS_MASTER` (required) - environmental variable pointing to your redis host and port in the format `host:port`. Your redis host can be a URL or IP and supports the `redis://` protocol.
+* `CACHE_EXPIRE` (optional) - determines how long each entry will persist, in milliseconds. Defaults to `300` (5 minutes).
+* `REDIS_PASSWORD` (optional) - Password required to connect to your redis service.
+
+After configuration, your .env file might look something like this:
 
 ```
 REDIS_URL=192.168.50.8:6000
+REDIS_PASSWORD=mypassword
 CACHE_EXPIRE=600
 ```
 
-### Caching on VIP Go 
+### Caching on VIP Go
 When using the [VIP Go Irving package](https://github.com/alleyinteractive/irving/tree/master/packages/vip-go), the caching service will use [VIP's Redis Helper Library](https://github.com/Automattic/vip-go-node/tree/master/src/redis).
 
 VIP requires a password in addition to the url and port (and the key used by VIP is different than core Irving).
