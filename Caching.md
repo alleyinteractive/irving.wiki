@@ -23,21 +23,22 @@ CACHE_EXPIRE=600
 ### Caching on VIP Go
 When using the [VIP Go Irving package](https://github.com/alleyinteractive/irving/tree/master/packages/vip-go), the caching service will use [VIP's Redis Helper Library](https://github.com/Automattic/vip-go-node/tree/master/src/redis).
 
-VIP requires a password in addition to the url and port (and the key used by VIP is different than core Irving).
-_Note: VIP will set these up for you._
-* `REDIS_MASTER` - Host and port of redis instance (separated by :)
-* `REDIS_PASSWORD` - Password necessary for interacting with Redis instance.
+# Setup
+Redis can be set up and configured in almost exactly the same way as you would for Irving core. Beyond setting up the npm package itself (the documentation for which is in the above link to the package directory), the only difference is you _must_ use the `REDIS_MASTER` env var. `REDIS_URL` will not be available.
 
 In addition to the Redis cache, VIP Go's infrastructure has a [Varnish page cache](https://wpvip.com/documentation/vip-go/caching-on-vip-go/#page-cache). Both the Redis and Varnish cache will automatically clear based on [VIP's caching logic](https://wpvip.com/documentation/vip-go/controlling-vip-go-page-cache/). Similar to a non-headless WordPress site, you may need to customize when the cache busts to meet your specific needs.
 
 The integration for VIP Go's cache busting is one of [WP Irving's integrations](https://github.com/alleyinteractive/wp-irving/blob/master/inc/integrations/class-vip-go.php).
 
-### Redis Cache Busting
-Irving core supports two custom routes to help bust the Redis cache. For WordPress builds, these will automatically be triggered as part of WP Irving.
+In addition, WP Irving has its own [cache manager class](https://github.com/alleyinteractive/wp-irving/blob/master/inc/class-cache.php) for handling cache busting for Irving's redis implementation.
 
-You can perform a GET request on,
-* `/bust-entire-cache` Clear entire cache.
-* `/bust-endpoint-cache?endpoint=/example-path/` Clear a specific route by passing the cache key (request path).
+### Redis Cache Busting
+Irving core supports two custom routes to help with the Redis cache. For WordPress builds, these will automatically be triggered as part of WP Irving.
+
+* `/purge-cache` - `POST` endpoint for purging the redis cache. This endpoint has two options:
+  * Fire a `POST` request to this endpoint without a request `body` and the entire Redis cache will be purged.
+  * Fire a `POST` request to this endpoint with a request `body` containing an array of paths. The post body should be in the format: `{ "paths": [ '/', '/test-path', '/third-path' ] }`
+* `/cache-keys` - `GET` endpoint that will return an array of all the cache keys you currently have in Redis.
 
 ### Roadmap
 * Ability to supply the Cache-Control headers from the endpoint.
