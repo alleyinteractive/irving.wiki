@@ -15,6 +15,7 @@ Documentation
 	1. [Creating and understanding your first component](Creating-and-understanding-your-first-component)
 	1. [Component Mapping](Component-Mapping)
 	1. [Core Components](Core-Components)
+	1. [Styled Components](Styled-Components)
 1. [Data API](Data-API)
 1. [Form API](Form-API)
 1. Irving Core
