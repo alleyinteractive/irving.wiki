@@ -25,6 +25,17 @@ module.exports = function customizeServer(app) {
   app.get('/my-fun-route', routeHandler);
 }
 ```
+* **`customizeRedirect`** (`irving.config.server.js`): Add custom redirect using the [Express Naked Redirect](https://www.npmjs.com/package/express-naked-redirect) package. You can pass the same config keys that the package accepts via the Irving `customizeRedirect` config key and Irving will use it to set up the redirect. Here is an example of how you would set it up in the `irving.config.server.js`:
+```javascript
+module.exports = {
+  name: 'irving-dev-app',
+  customizeRedirect: {
+    subDomain: 'cool',
+    protocol: 'https',
+  },
+};
+```
+The above config would set up the site to redirect from `http://interesting.site` into `https://cool.interesting.site`. It is important that the redirect is set up before activating this or you can run into issues.
 * **`customizeDevServer`** (`irving.config.server.js`): Customize Irving's development express server that will run when using the `irving dev` command. Expects a function that will receive the express `app` for you to modify.
 * **`customizeProdServer`** (`irving.config.server.js`): Customize Irving's production express server that will run when using the `irving start` command. Expects a function that will receive the express `app` for you to modify.
 * **`defaultState`** (`irving.config.js`): Customize Irving's default redux state. Expects a function that returns an object containing default state fields that will be merged into Irving's defaults. Example:
