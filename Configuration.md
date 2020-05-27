@@ -29,10 +29,10 @@ module.exports = function customizeServer(app) {
 ```javascript
 module.exports = {
   name: 'irving-dev-app',
-  customizeRedirect: {
+  customizeRedirect: () => ({
     subDomain: 'cool',
     protocol: 'https',
-  },
+  }),
 };
 ```
 The above config would set up the site to redirect from `http://interesting.site` into `https://cool.interesting.site`. It is important that the redirect is set up before activating this or you can run into issues.
