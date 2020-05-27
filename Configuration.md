@@ -5,7 +5,7 @@ Due to Irving being an isomorphically-rendered app, configuration is split into 
 # Config Fields
 
 * **`name`** (both configs): Name of your app or plugin.
-* **`babelConfig`** (`irving.config.server.js`): Modify Irving's core babel configuration object. Expects a function that recieves Irving's core Babel configuration object and returns a valid Babel configuration containing your modifications. You might use this config field to add babel plugins and transforms for use in your app or modify Irving's core configuration to better suit your needs. Example:
+* **`babelConfig`** (`irving.config.server.js`): Modify Irving's core babel configuration object. Expects a function that receives Irving's core Babel configuration object and returns a valid Babel configuration containing your modifications. You might use this config field to add babel plugins and transforms for use in your app or modify Irving's core configuration to better suit your needs. Example:
 ```javascript
 module.exports = (config) => {
   const { plugins } = config;
@@ -137,7 +137,7 @@ export default function getReducers() {
   };
 }
 ```
-* **`webpackConfig`** (`irving.config.server.js`): Customize Irving's internal webpack config. Expects a function that receives Irving's core webpack config as it's first parameter and the current `mode` (`production` or `development`) as its second parameter. This function should return your modified webpack config. Example:
+* **`webpackConfig`** (`irving.config.server.js`): Customize Irving's internal webpack config. Expects a function that receives Irving's core webpack config as its first parameter and the current `mode` (`production` or `development`) as its second parameter. This function should return your modified webpack config. Example:
 ```javascript
 // in config/getWebpackConfig.js
 module.exports = (configs) => (
@@ -155,7 +155,7 @@ module.exports = (configs) => (
   })
 );
 ```
-* **`sagas`** (`irving.config.js`): Customize Irving's core sagas. Expects a function that recieves Irving's core sagas and returns an updated array of sagas. Example:
+* **`sagas`** (`irving.config.js`): Customize Irving's core sagas. Expects a function that receives Irving's core sagas and returns an updated array of sagas. Example:
 ```javascript
 // in /sagas/index.js
 import { takeLatest } from 'redux-saga/effects';
