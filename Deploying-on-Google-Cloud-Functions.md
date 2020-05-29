@@ -30,7 +30,7 @@ ROOT_URL: https://YOUR_REGION-PROJECT-NUMBER.cloudfunctions.net/FUNCTION_NAME # 
 > This is the recommended way to avoid adding params to the `gcloud` command.
 > Here is an example of the `ROOT_URL` used with Cloud Functions (for testing purposes maybe): https://us-east1-test-24587.cloudfunctions.net/test-function
 
-5. If you need to run a custom build step, you can add the `gcp-build` script command. Here is what it does from [Google](https://cloud.google.com/appengine/docs/standard/nodejs/running-custom-build-step).
+5. If you need to run a custom build step, you can add the `gcp-build` script command. [Here are more details](https://cloud.google.com/appengine/docs/standard/nodejs/running-custom-build-step) of what it does from Google.
 
 6. Here is how you `package.json` would look like:
 
