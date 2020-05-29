@@ -10,7 +10,7 @@ Every host is different, but you'll want to deploy the application to your host'
 
 Detailed Instructions for
 * AWS (coming soon)
-* Google Cloud Functions (coming soon)
+* [Google Cloud Functions](Deploying-on-Google-Cloud-Functions)
 * Docker (coming soon)
 * [Heroku](Deploying-on-Heroku)
 * [VIP Go](Deploying-on-VIP-Go)
