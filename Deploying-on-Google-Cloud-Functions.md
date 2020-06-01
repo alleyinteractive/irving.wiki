@@ -16,6 +16,8 @@ You can use Irving with Cloud Functions following the steps below:
 1. In the root of your Irving project, create an `index.js` file (this file should have the same name as the one in the `package.json` main key) with the following content:
 
 ```javascript
+// index.js
+
 module.exports.irving = require('@irvingjs/core/server');
 ```
 > The `irving` name exported will be the `--entry-point` used for Cloud Functions to run your Irving site. That means you can have a `functionName` called `site-xyx` and an entry point of `irving`.
