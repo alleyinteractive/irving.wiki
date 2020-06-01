@@ -41,8 +41,14 @@ module.exports = (config) => {
 
 ```
 
+## basicAuth
+(irving.config.js): This field, combined with the `BASIC_AUTH_USER` and `BASIC_AUTH_PASSWORD`, will add a basic authentication layer on top of your entire Irving site. This config field expects a boolean.
+
 ## cacheService
 (both configs): Customize service used for caching component endpoint responses. Default service is [Redis](Caching.md), configuration for which can be added via environmental variables. This config field can only be modified once and expects a function that returns an object containing caching methods (see cache service docs). NOTE: if you create your own cache service, you _must_ include it in both `irving.config.js` and `irving.config.server.js` or the core cache service will be used as a fallback in some places.
+
+## cacheClient
+(both configs): Customize creation of cache client. Currently we only support Redis for this config field. If you'd like to replace the client with something other than Redis you will need to use the `cacheService` config. This config field can only be modified once and expects a function returning your cache client (see cache service docs). NOTE: if you create your own cache client, you _must_ include it in both `irving.config.js` and `irving.config.server.js` or the core cache service will be used as a fallback in some places.
 
 ## customizeServer
 (`irving.config.server.js`): Customize Irving's express server. Expects a function that will receive the express `app` for you to modify. Example:
