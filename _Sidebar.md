@@ -9,6 +9,7 @@ Documentation
 	1. [Understanding a Production Deploy](Deploying-a-New-Project)
 	1. AWS (coming soon)
 	1. Docker (coming soon)
+        1. [Google Cloud Functions](Deploying-on-Google-Cloud-Functions)
 	1. [Deploying on Heroku](Deploying-on-Heroku)
 	1. [Deploying on VIP Go](Deploying-on-VIP-Go)
 1. [Components API](Components-API)
