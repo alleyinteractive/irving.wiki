@@ -34,7 +34,7 @@ ROOT_URL: https://YOUR_REGION-PROJECT-NUMBER.cloudfunctions.net/FUNCTION_NAME # 
 
 5. If you need to run a custom build step, you can add the `gcp-build` script command. [Here are more details](https://cloud.google.com/appengine/docs/standard/nodejs/running-custom-build-step) of what it does from Google.
 
-6. Here is how you `package.json` would look like:
+6. Here is what your `package.json` might look like:
 
 ```json
 {
@@ -46,7 +46,6 @@ ROOT_URL: https://YOUR_REGION-PROJECT-NUMBER.cloudfunctions.net/FUNCTION_NAME # 
     "dev": "irving dev",
     "build": "irving build",
     "start": "irving start",
-    "styleguide:dev": "BABEL_ENV=app NODE_ENV=production npx styleguidist build --config ./config/styleguide.config.js",
     "gcp-build": "irving build",
     "deploy": "gcloud functions deploy YOUR_FUNCTION_NAME --entry-point=irving --region=YOUR_REGION --env-vars-file=.env.yaml --runtime=nodejs10 --trigger-http"
   },
