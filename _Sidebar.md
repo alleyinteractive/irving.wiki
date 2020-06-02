@@ -10,7 +10,6 @@ Documentation
 	1. [Deploying on Google Cloud Functions](Deploying-on-Google-Cloud-Functions)
 	1. [Deploying on Heroku](Deploying-on-Heroku)
 	1. [Deploying on VIP Go](Deploying-on-VIP-Go)
-	1. Docker (coming soon)
 1. [Components API](Components-API)
 	1. [Creating and understanding your first component](Creating-and-understanding-your-first-component)
 	1. [Component Mapping](Component-Mapping)
