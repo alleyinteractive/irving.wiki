@@ -13,7 +13,6 @@ Detailed Instructions for
 * [Google Cloud Functions](Deploying-on-Google-Cloud-Functions)
 * [Heroku](Deploying-on-Heroku)
 * [VIP Go](Deploying-on-VIP-Go)
-* Docker (coming soon)
 
 ### Deploying to filesystem
 This process will depend on your host, but first, you'll need to get your Irving Core project onto your host. This probably means cloning your repo to the proper location (AWS) or authorizing a connection via Github (Heroku).
