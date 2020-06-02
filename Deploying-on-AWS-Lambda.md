@@ -59,7 +59,7 @@ functions:
 
 ## Checking AWS Lambda support locally
 
-To test AWS Lambda support locally, we recommend installing the `serverless-offline` package.Here are the steps if you need to use this package:
+To test AWS Lambda support locally, we recommend installing the `serverless-offline` package. Here are the steps if you need to use this package:
 
 1. [Set up your project](#Project-setup) for AWS Lambda integration.
 2. `npm install serverless-offline`
