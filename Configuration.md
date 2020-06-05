@@ -175,9 +175,11 @@ module.exports = {
 ```javascript
 const colorFunction = require('postcss-color-function');
 
-module.exports = () => ({
+module.exports = (config) => ({
+  ...config,
   plugins: [
-    'postcss-color-function',
+    ...config.plugins,
+    colorFunction(),
   ]
 });
 ```
