@@ -45,3 +45,4 @@ Documentation
 1. Integrations
     1. [WordPress-Integration](WordPress-Integration)
 1. [Creating Your Own Extension Package](Creating-a-Package)
+    1. [Unit Tests](Writing-and-Running-Unit-Tests)
