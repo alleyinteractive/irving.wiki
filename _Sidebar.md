@@ -12,6 +12,7 @@ Documentation
 	1. [on VIP Go](Deploying-on-VIP-Go)
 1. [Components API](Components-API)
 	1. [Creating and understanding your first component](Creating-and-understanding-your-first-component)
+	1. [Component Structure](Component-Structure)
 	1. [Component Mapping](Component-Mapping)
 	1. [Core Components](Core-Components)
 	1. [Styled Components](Styled-Components)
