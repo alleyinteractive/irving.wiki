@@ -2,7 +2,7 @@ The purpose of this doc is to detail the lifecycle of a request within Irving. U
 
 # Request Flow
 ![Diagram of the Irving request lifecycle](https://lh6.googleusercontent.com/_LH4AdMdGv6S_vQ_rb54hMZPzl21_iraEMd4EVaNy5hloV_buYopMvKKqapPnLyV3Zu2HjgDYxJxE7rpLCyp=w2560-h946-rw)
-[View on drive](https://drive.google.com/open?id=1nRoICa0niPGIsP-YmyeCB_GhnHF3d3YM)
+[View image on drive](https://drive.google.com/open?id=1nRoICa0niPGIsP-YmyeCB_GhnHF3d3YM)
 
 ## Request 1 (external URL, rendered server-side)
 * User enters `example.com` into their URL bar
