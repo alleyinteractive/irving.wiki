@@ -1,5 +1,7 @@
 Please refer to http://storybook.irvingjs.com/ for all documentation.
 
+This wiki is in the process of be deprecated.
+
 
 --------------------
 
