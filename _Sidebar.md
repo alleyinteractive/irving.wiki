@@ -38,5 +38,3 @@ Documentation
 	1. [Proxying](Proxying-Requests)
 	1. [SEO](Search-Engine-Optimization-Considerations)
 	1. [Styling Components](Styling-Components)
-1. [Creating Your Own Extension Package](Creating-a-Package)
-    1. [Unit Tests](Writing-and-Running-Unit-Tests)
