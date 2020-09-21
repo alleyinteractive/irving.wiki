@@ -38,10 +38,6 @@ Documentation
 	1. [Proxying](Proxying-Requests)
 	1. [SEO](Search-Engine-Optimization-Considerations)
 	1. [Styling Components](Styling-Components)
-	1. Integrating JS libraries (coming soon)
-	1. Loading state (coming soon)
-	1. Styleguide (coming soon)
-	1. Favicon (coming soon)
 1. Integrations
     1. [WordPress-Integration](WordPress-Integration)
 1. [Creating Your Own Extension Package](Creating-a-Package)
