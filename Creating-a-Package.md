@@ -1,1 +1,0 @@
-[See Storybook for the latest documentation on this subject|http://storybook.irvingjs.com/?path=/docs/architecture-creating-a-package--page]
